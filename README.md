@@ -119,6 +119,11 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
 
 .hobbies to talk about
   * no time left so far - overtime required
+  * to talk about / talkies
+    * Caterham: Superseven
+    * AC Shelby Cobra 527
+    * embedded : ESP32, ARDUINO, RP2040, Pi3b-5+
+
 
     
 .linux
@@ -131,6 +136,7 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
 - Korg Wavestation
 - Korg Wavestate
 - Korg M1
+- Roland ..
 - Yamaha DX7
 
   
@@ -203,7 +209,7 @@ Besonderer Hinweis für den elektronischen Rechtsverkehr mit Strafverfolgungsbeh
 
 Die Einreichung einer Strafanzeige und/oder eines Strafantrags bei einer Staatsanwaltschaft oder einem Amtsgericht ist nicht formgebunden und deshalb grundsätzlich auch per E-Mail möglich. Die Nutzung der oben genannten sicheren Übermittlungswege bietet jedoch den Vorteil, dass Ihre persönlichen Daten geschützt sind und die Einreichung rechtssicher dokumentiert wird. Sollten Sie sich dennoch für eine Übermittlung per E-Mail entscheiden, geben Sie bitte möglichst Ihren vollständigen Namen, Ihre Adresse und eine Telefonnummer für Rückfragen an.
 
-## .D
+## .DE (rechtsstaat nie links)
 
 ### NS/u
 Max sportif / sportmax
@@ -235,8 +241,8 @@ not worth the time for an application
 * corrupt, bankrupt, sold to including uploaded fotos
 * tried within a week 3 times to upload fotos , next day all uploaded fotos were deleted/disappered email address for registration blocked, new email next try .. 3 times
 * -> magnific
-
-* offline 
+* offline (2026)
+  
 ### .flickr
 
 * 1000 fotos limit 
@@ -250,6 +256,9 @@ The user or domain that you are sending to (or from) has a policy that prohibite
 
 $:> git pull https://github.com/jurgenvorbach/1.curriculum.vitae <br/>
 Unable to open repository '%s' '.' [-3] - could not find repository at '.'
+
+### .Glassdoor 
+..: der Glaube macht’s 
 
 ### .Google
 
@@ -274,18 +283,19 @@ for better life : let others „don’t be evil“
   * *  is a fully free Android distribution running on several devices, a free software mobile operating system putting the emphasis on freedom and privacy/security. It is based on LineageOS and replaces or avoids every proprietary component of the system, such as user-space...
   *  Mobian
   *  * is a project to port the Debian Linux distribution running the mainline Linux kernel to smartphones and tablets.
-  
-
 
 * eBay + PayPal Käuferschutz
 * Gmail.com / https://mail.google.com
   
 ### .Instagram 
 
+* required selfie upload for new account, fantasy email and name !❗️
 * 7,99€ per month to watch their ads!
 * 4€ for WhatsApp
-*  not taxed in Germany
+* not taxed in Germany
 
+### .kununu
+Server KONFIGURATIONSFEHLER 
   
 ### .LinkedIn
 
