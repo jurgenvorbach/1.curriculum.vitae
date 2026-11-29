@@ -6,9 +6,9 @@
 
 <table border=“0“>
  <tr width=“100%”>
- <td align=““ width=“”></td>
- <td align=“right” width=“25%” >
- <img src=“/1.curriculum.vitae/000.images/IMG_6678.jpeg“ alt=„id” />
+ <td align=““ width=“85%” colour=“#0x000000”> so-es-denn-will:..web.will.Öffentlichkeit,.publicity.Photo.Ausweis.ID raspberry pi gehackt: pi-hole deaktiviert , will Werbung </td>
+ <td align=“right” width=“” >
+ <img src=/000.images/IMG_6678.jpeg alt=„id” width=„20px“ />
 </td>
 </tr>
 </table>
