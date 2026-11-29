@@ -21,10 +21,11 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
   - 2005 ASEL THALES RSS
   - * Applied-for: PhD WiMAX 
 
-
+.club66
+ - ein Muss für AL, PL, und Vorgesetzte 
 
 .tes
-<small><small><small>
+<small>
 - _* is your partner for complex electronic projects and offers an innovative portfolio of smart technology products and solutions in combination with professional electronic design & lifetime services such as
 
 - top100 Arbeitgeber 
@@ -40,7 +41,7 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
 
   
    _* architects, develops and tests your products, supports your industrialization processes and accompanies you through the entire product lifetime._
-<small/><small/><small/>
+<small/>
 
 * 2014/.. TES
 * 2016/17 HH :: SEO/ Senior Engineer 
@@ -275,6 +276,19 @@ unterhält mit Kinderwagen Fraktion
 *  * Account komplett entfernt? von YT ?.?.?.
 *  Hamburg Landungsbrücken und Finkenwerder
 *  * et.al https://m.youtube.com/@notimetolose.timelapse9251
+ 
+### .studio.YouTube.com
+Erweiterte Funktionen hinzufügen
+Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Genehmigung dauert normalerweise nur ein paar Stunden.
+*Weitere Informationen*
+
+[ ] Nimm ein 6-sekündiges Video von dir auf
+
+[ ] Einen amtlichen Ausweis verwenden
+
+[ ] *Baue nach und nach deinen Kanalverlauf aus*
+
+ * _Du kannst deinen Kanalverlauf ausbauen, indem du YouTube weiter nutzt und unsere Community-Richtlinien einhältst. Sobald dein Kanalverlauf ausreicht, werden weitere Funktionen automatisch für dich aktiviert. (Bei dieser Option muss ein Creator in der Regel 2 Monate lang aktiv sein.)_
 
 ### not a Single Day Electrical Engineering 
 
