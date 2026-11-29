@@ -7,8 +7,8 @@
 <table border=“0“>
  <tr width=“100%”>
  <td align=““ width=“85%” colour=“0x000000”> so-es-denn-will:..web.will.Öffentlichkeit,.publicity.Photo.Ausweis.ID 
-  <br/>raspberry pi gehackt: pi-hole deaktiviert , will Werbung 
-  <br/> Stuttgart: Privatbriefkästen sind öffentliches Eigentum </td>
+  <br/> raspberry pi gehackt: pi-hole deaktiviert , will Werbung 
+  <br/> Stuttgart: Privatbriefkästen sind öffentliches Gut </td>
  <td align=“right” width=“” >
  <img src=/000.images/IMG_6678.jpeg alt=„id” width=„20px“ />
 </td>
@@ -162,6 +162,9 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
   * inzw hat eine Bosch nahe Bank dies übernommen
 
 - Zuviel Ärger mit Scien/tology , nicht nur im Briefkasten
+- Privat-Briefkästen sind öffentliches Gut (der Nachbarn)
+
+
   
 - Debis
   * lässt sich von Telekom kaufen
