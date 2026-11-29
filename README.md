@@ -8,7 +8,7 @@
  <tr width=“100%”>
  <td align=““ width=“”></td>
  <td align=“right” width=“25%” >
- <img src=“IMG_6678.jpeg“ alt=„id” />
+ <img src=“/1.curriculum.vitae/000.images/IMG_6678.jpeg“ alt=„id” />
 </td>
 </tr>
 </table>
