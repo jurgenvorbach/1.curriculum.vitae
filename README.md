@@ -47,7 +47,9 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
 * 2016/17 HH :: SEO/ Senior Engineer 
 * 2018/19 M R-S GUI Radio.mil
 * 2020/21 U S :: PL MGR Telefunken Radio.mil
-* 2023/.. /10 STrpz
+* kununu.de: SERVER KONFIGURATIONSFEHLER
+* 2022/.. (I)
+* 2023/.. /10 (FR) STrpz
 
 .motivation 
 - C++
@@ -204,6 +206,9 @@ goldene Absage im Rahmen. Glück gehabt, kein Fahrzeug von.
 
 ### B/osch
 not worth the time for an application 
+ - R.Bosch : “keine Juden in meiner Firma“
+ - Stiftung: „wie leben den Geist von Robert Bosch“
+ - Bismarck: „wir, icke und die juten..“
 
 ### .apple
 
