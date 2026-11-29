@@ -352,3 +352,16 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 - ===  http://geboren-in-schwaben.de/stuttgart  ===
 - == http://leben-ohne-deutsche-staatsbürgerschaft.de = 
 - .
+
+
+
+<table border=“0“>
+ <tr border=“0“ width=“100%”>
+ <td align=“center”> 
+ ================= BUNDESREPUBLIK DEUTSCHLAND  =================
+ </td>
+ <td align=“right” width=“” >
+ <img src=/000.images/IMG_6680.jpeg alt=„id” width=„20px“ />
+</td>
+</tr>
+</table>
