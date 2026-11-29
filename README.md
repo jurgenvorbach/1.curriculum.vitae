@@ -4,8 +4,8 @@
 
 (_locked-out_) LinkedIn: Vorbach DEUTSCHLAND AG
 
-<table><tr><td align=“right“ width=“80%”></td><td>
- <img align=“right“ width=“25%” src=“/000.images/IMG_6678.jpeg“/>
+<table width=“100%” border=“0“><tr><td align=“right“ width=“80%”></td><td>
+ <img align=“right“ width=“25%” src=“000.images/IMG_6678.jpeg“/>
 </td></tr></table>
 
 
