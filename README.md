@@ -10,7 +10,7 @@
   <br/> raspberry pi gehackt: pi-hole deaktiviert , will Werbung 
   <br/> Stuttgart: Privatbriefkästen sind öffentliches Gut </td>
  <td align=“right” width=“” >
- <img src=/000.images/IMG_6678.jpeg alt=„id” width=„20px“ />
+ <img src=/000.images/IMG_6693.jpeg alt=„id” width=„20px“ />
 </td>
 </tr>
 </table>
