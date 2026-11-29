@@ -104,8 +104,8 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
 * * A dedicated and highly driven Senior Director with 20+ years of experience and a proven track record of strategic leadership, technological innovation, and cross-functional team management. Broad technical knowledge, strong business acumen, and demonstrated critical thinking and problem-solving competencies acquired over a career which encompassed key roles in several start-ups, founding a successful entrepreneurial venture, and senior positions in a leading Fortune 500 tech company. Extensive experience with chip and system architecture, software development, product strategy development and implementation, and successful management of several product designs from conception to completion.
 
 .linux
-- for life
-- * DLD -> SuSe -> Ubuntu, RaspberrOS, et.al.
+- for life ❤️
+  * DLD -> SuSe -> Ubuntu, RaspberrOS, et.al.
   * macOS
 
 .music
@@ -132,24 +132,35 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
 
 ## .stuttgart
 
-- alle Wohnungseigentümer die sich im Beirat engagiert hatten um Kosten/Ausgaben zu limitieren sind kurz darauf an Krebs/cancer verstorben
-- der letzte Hausverwalter an einem Herzinfarkt
-- inzw hat eine Bosch nahe Bank dies übernommen
+- wohneigentum
+  * alle Wohnungseigentümer die sich im Beirat engagiert hatten um Kosten/Ausgaben zu begrenzen sind kurz darauf an Krebs/Cancer verstorben
+  * der letzte Hausverwalter an einem Herzinfarkt
+  * inzw hat eine Bosch nahe Bank dies übernommen
 
 - Zuviel Ärger mit Scien/tology , nicht nur im Briefkasten
+  
+- Debis
+  * lässt sich von Telekom kaufen
+  * Bio: ein Parasit übernimmt den Host
+
+- EnBW
+  + lässt sich von TWS kaufen.
+  + Bio: ein Parasit übernimmt den Host
 
 - es grüßen:
-- * Daimler
-- * Audi
-- * Porsche
-- * Bosch 
-- *  Adobe IBM MICROSOFT HP et.al
+  * Daimler
+  * Audi
+  * Porsche
+  * Bosch 
+  *  Adobe IBM MICROSOFT HP et.al
 
 - Hausdurchsuchung bei Eltern bzgl. Software
-- * Microsoft Windows & Cinema 4D
+  * Microsoft Windows & Cinema 4D
 
-- online Virus auf elterlichem PC, Blockade, anzurufen unter …
-- * Polizei: „da machen wir nichts“
+- online Virus auf elterlichem PC,
+  * Bildschirm-/PC-Blockade, anzurufen unter … (Lösegeld)
+  * Nummernblock aus Ausland an dt. Firma im Osten exDDR vergeben
+  * Polizei: „da machen wir nichts“
   
 - wenn dir als Kind in der Straßenbahn jmd sein Würstchen wienert und die Geschenke verspricht wenn man mitkommt.. ist es Stuttgart!
 
@@ -286,7 +297,7 @@ unterhält mit Kinderwagen Fraktion
 ### .studio.YouTube.com
 Erweiterte Funktionen hinzufügen
 Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Genehmigung dauert normalerweise nur ein paar Stunden.
-*Weitere Informationen*
+*[Weitere Informationen](https://studio.youtube.com)*
 
 - [x] Nimm ein 6-sekündiges Video von dir auf
 
