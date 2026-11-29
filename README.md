@@ -6,7 +6,9 @@
 
 <table border=“0“>
  <tr width=“100%”>
- <td align=““ width=“85%” colour=“#0x000000”> so-es-denn-will:..web.will.Öffentlichkeit,.publicity.Photo.Ausweis.ID raspberry pi gehackt: pi-hole deaktiviert , will Werbung </td>
+ <td align=““ width=“85%” colour=“0x000000”> so-es-denn-will:..web.will.Öffentlichkeit,.publicity.Photo.Ausweis.ID 
+  <br/>raspberry pi gehackt: pi-hole deaktiviert , will Werbung 
+  <br/> Stuttgart: Privatbriefkästen sind öffentliches Eigentum </td>
  <td align=“right” width=“” >
  <img src=/000.images/IMG_6678.jpeg alt=„id” width=„20px“ />
 </td>
@@ -115,6 +117,10 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
 - Monier M.
 * * A dedicated and highly driven Senior Director with 20+ years of experience and a proven track record of strategic leadership, technological innovation, and cross-functional team management. Broad technical knowledge, strong business acumen, and demonstrated critical thinking and problem-solving competencies acquired over a career which encompassed key roles in several start-ups, founding a successful entrepreneurial venture, and senior positions in a leading Fortune 500 tech company. Extensive experience with chip and system architecture, software development, product strategy development and implementation, and successful management of several product designs from conception to completion.
 
+.hobbies to talk about
+  * no time left so far - overtime required
+
+    
 .linux
 - for life ❤️
   * DLD -> SuSe -> Ubuntu, RaspberrOS, et.al.
@@ -250,11 +256,11 @@ Unable to open repository '%s' '.' [-3] - could not find repository at '.'
 for better life : let others „don’t be evil“
 * Android & googlePlay-free , MTK—Chip
 * [Alternative.to](https://alternativeto.net/software/android/?license=free)
-* * Nura
+  * Nura
   * * Nura (formerly postmarketOS) extends the free and open source operating system Alpine Linux to run on smartphones and other mobile devices. Alpine is a security-oriented, light-weight Linux distribution based on musl libc and BusyBox.
-* * CalyxOS
+  * CalyxOS
   * * Everyone needs a phone. Not everyone wants governments and corporations tracking their every move and spying on their communications. CalyxOS lets you have your cake and eat it too, with "Privacy by Design".
-* * LineageOS
+  * LineageOS 
   * * Free and open-source Android-based operating system for smartphones and tablets, designed to enable deep customization, enhanced privacy controls, regular security updates, and broad device compatibility without default proprietary Google services.
   * /e/OS/
   * * /e/ is a fork of LineageOS that aims to be completely free of everything Google. Not only that, but there are a number of goals the developer has in mind for /e/ that more people feel are vital to a mobile operating system.
