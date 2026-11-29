@@ -191,12 +191,18 @@ Firmen-Leasingwagen sollte es wohl nie werden.
 ### P/orsche
 goldene Absage im Rahmen. Glück gehabt, kein Fahrzeug von. 
 
+### B/osch
+not worth the time for an application 
+
 ### .apple
 
 - iOS Update 27.2.1
 - * es fehlen Textpassagen in draft Mails plötzlich nach Update
   * 
 ### .eyeem
+* corrupt, bankrupt, sold to including uploaded fotos
+* tried within a week 3 times to upload fotos , next day all uploaded fotos were deleted/disappered email address for registration blocked, new email next try .. 3 times
+* -> magnific
 
 * offline 
 ### .flickr
@@ -282,16 +288,19 @@ Erweiterte Funktionen hinzufügen
 Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Genehmigung dauert normalerweise nur ein paar Stunden.
 *Weitere Informationen*
 
-[ ] Nimm ein 6-sekündiges Video von dir auf
+- [x] Nimm ein 6-sekündiges Video von dir auf
 
-[ ] Einen amtlichen Ausweis verwenden
+- [ ] Einen amtlichen Ausweis verwenden
 
-[ ] *Baue nach und nach deinen Kanalverlauf aus*
+- [ ] **Baue nach und nach deinen Kanalverlauf aus**
 
  * _Du kannst deinen Kanalverlauf ausbauen, indem du YouTube weiter nutzt und unsere Community-Richtlinien einhältst. Sobald dein Kanalverlauf ausreicht, werden weitere Funktionen automatisch für dich aktiviert. (Bei dieser Option muss ein Creator in der Regel 2 Monate lang aktiv sein.)_
 
-### not a Single Day Electrical Engineering 
+- **Wie lange werden meine Daten gespeichert?**
+* Daten zur Identitätsbestätigung werden nach spätestens
+2 Jahren automatisch gelöscht, oft aber früher.
 
+### not a Single-Day Electrical Engineering , Marriage-Days w/ software 
 ## DEUTSCH DEMOKRATISCH STUTTGART 
 
 - ===  http://geboren-in-schwaben.de/stuttgart  ===
