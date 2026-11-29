@@ -229,14 +229,15 @@ goldene Absage im Rahmen. Glück gehabt, kein Fahrzeug von.
 ### B/osch
 not worth the time for an application 
  - R.Bosch : “keine Juden in meiner Firma“
- - Stiftung: „wie leben den Geist von Robert Bosch“
+ - Stiftung: „wir leben den Geist von Robert Bosch“
  - Bismarck: „wir, icke und die juten..“
 
 ### .apple
 
 - iOS Update 27.2.1
 - * es fehlen Textpassagen in draft Mails plötzlich nach Update
-  * 
+  * neue Fehler in Foto Bearbeitung
+    
 ### .eyeem
 * corrupt, bankrupt, sold to including uploaded fotos
 * tried within a week 3 times to upload fotos , next day all uploaded fotos were deleted/disappered email address for registration blocked, new email next try .. 3 times
