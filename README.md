@@ -243,9 +243,15 @@ not worth the time for an application
 
 ### .apple
 
-- iOS Update 27.2.1
-- * es fehlen Textpassagen in draft Mails plötzlich nach Update
-  * neue Fehler in Foto Bearbeitung
+- iPhone Pro
+  * Stolen !, too many RAW shirts on my way
+- iPhone *
+  * iOS Update 27.2.1
+    * es fehlen Textpassagen in draft Mails plötzlich nach Update
+    * neue Fehler in Foto Bearbeitung
+- Apple Watch
+  * Too Many Passcode Attempts
+Reset Apple Watch and pair again.
 
 ### .archos
 - Software Update: some codecs missing, some videos did not play anymore
