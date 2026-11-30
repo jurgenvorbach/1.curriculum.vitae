@@ -65,10 +65,11 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
 
 .motivation 
 - C++
-- Grady Booch is an American software engineer, best known for developing the Unified Modeling Language with Ivar Jacobson and James Rumbaugh. 
-- The Standard Template Library was a software library originally designed by Alexander Stepanov for the C++ programming language that influenced many parts of the C++ Standard Library, though no longer is actively maintained and is now mostly integrated into the C++ standard library itself. It provides four components called algorithms, containers, functors, and iterators 
+- *Grady Booch* is an American software engineer, best known for developing the Unified Modeling Language with Ivar Jacobson and James Rumbaugh. 
+- *The Standard Template Library* was a software library originally designed by Alexander Stepanov for the C++ programming language that influenced many parts of the C++ Standard Library, though no longer is actively maintained and is now mostly integrated into the C++ standard library itself. It provides four components called algorithms, containers, functors, and iterators 
 - Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides, with a foreword by Grady Booch
-- The Boost C++ Libraries (also known simply as Boost) are a set of libraries for the C++ programming language that provides support for tasks and structures such as linear algebra, pseudorandom number generation, multithreading, image processing, regular expressions, and unit testing. It currently contains 170 individual libraries.
+- *Design Patterns* : Elements of Reusable Object-Oriented Software (1994) is a software engineering book describing software design patterns. The book was written by Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides, with a foreword by Grady Booch. The book is divided into two parts, with the first two chapters exploring the capabilities and pitfalls of object-oriented programming, and the remaining chapters describing 23 classic software design patterns. The book includes examples in C++ and Smalltalk.
+- *The Boost C++ Libraries* (also known simply as Boost) are a set of libraries for the C++ programming language that provides support for tasks and structures such as linear algebra, pseudorandom number generation, multithreading, image processing, regular expressions, and unit testing. It currently contains 170 individual libraries.
 - Qt (/ˈkjuːt/ pronounced "cute"[7][8]) is a cross-platform application development framework for creating graphical user interfaces as well as cross-platform applications that run on various software and hardware platforms such as Linux, Windows, macOS, Android or embedded systems
 
 .jobdescription
@@ -162,17 +163,19 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
   * inzw hat eine Bosch nahe Bank dies übernommen
 
 - Zuviel Ärger mit Scien/tology , nicht nur im Briefkasten
+  * Träume in Farbe (nur in meiner Whg), „*mitten drin statt nur dabei*“
+
 - Privat-Briefkästen sind öffentliches Gut (der Nachbarn)
 
 
   
 - Debis
   * lässt sich von Telekom kaufen
-  * Bio: ein Parasit übernimmt den Host
+  * Bio: ein Parasit übernimmt den Wirt
 
 - EnBW
   + lässt sich von TWS kaufen.
-  + Bio: ein Parasit übernimmt den Host
+  + Bio: ein Parasit übernimmt den Wirt
 
 - es grüßen:
   * Daimler
@@ -185,11 +188,14 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
   * Microsoft Windows & Cinema 4D
 
 - online Virus auf elterlichem PC,
-  * Bildschirm-/PC-Blockade, anzurufen unter … (Lösegeld)
+  * Bildschirm-/PC-Blockade, „*nicht ausschalten*“ .. anzurufen unter … (Lösegeld)
   * Nummernblock aus Ausland an dt. Firma im Osten exDDR vergeben
   * Polizei: „da machen wir nichts“
   
 - wenn dir als Kind in der Straßenbahn jmd sein Würstchen wienert und die Geschenke verspricht wenn man mitkommt.. ist es Stuttgart!
+
+## .Generalbundesanwaltschaft 2010
+… sent a photographer …
 
 ## .StA 
 
@@ -240,13 +246,20 @@ not worth the time for an application
 - iOS Update 27.2.1
 - * es fehlen Textpassagen in draft Mails plötzlich nach Update
   * neue Fehler in Foto Bearbeitung
-    
+
+### .archos
+- Software Update: some codecs missing, some videos did not play anymore
+- -> Apple: macOS , no mo windows-codecs
+
 ### .eyeem
 * corrupt, bankrupt, sold to including uploaded fotos
 * tried within a week 3 times to upload fotos , next day all uploaded fotos were deleted/disappered email address for registration blocked, new email next try .. 3 times
 * -> magnific
 * offline (2026)
-  
+
+### .feiyu tech
+* gimbal worked few days normal with GoPro, then always returned to parking position and turned off automatically 
+
 ### .flickr
 
 * 1000 fotos limit 
@@ -290,7 +303,10 @@ for better life : let others „don’t be evil“
 
 * eBay + PayPal Käuferschutz
 * Gmail.com / https://mail.google.com
-  
+
+### .gopro 
+no mo connection to table and cellphone via wifi 
+
 ### .Instagram 
 
 * required selfie upload for new account, fantasy email and name !❗️
@@ -304,6 +320,12 @@ Server KONFIGURATIONSFEHLER
 ### .LinkedIn
 
 * requires passport upload. persona-ID 
+
+### .sony
+no mo connection Camera/lense ILCE to cellphone after .. period
+
+### .storm32
+* worked few days normal, after that no mo (no changes, just in my apartment)
 
 ### .Stuttgart 
 unterhält mit Kinderwagen Fraktion 
@@ -320,6 +342,10 @@ unterhält mit Kinderwagen Fraktion
   * ( nur 3 von 100 Appartements bekamen den alten Zähler ersetzt! Winner! )
 
   * verbaut durch Drittfirma - EnBW fein raus
+
+### .yahoo
+
+* multiple tries in Italy france w/ new SIM cards to create an email account: “*too many tries*”,.. sms never arrived,.. ,.. et.al
 
 ### .YouTube 
 
