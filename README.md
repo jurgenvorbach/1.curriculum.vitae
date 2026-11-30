@@ -366,7 +366,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 - [ ] **Baue nach und nach deinen Kanalverlauf aus**
 
- * _Du kannst deinen Kanalverlauf ausbauen, indem du YouTube weiter nutzt und unsere Community-Richtlinien einhältst. Sobald dein Kanalverlauf ausreicht, werden weitere Funktionen automatisch für dich aktiviert. (Bei dieser Option muss ein Creator in der Regel 2 Monate lang aktiv sein.)_
+ * _Du kannst deinen Kanalverlauf ausbauen, indem du YouTube weiter nutzt und unsere Community-Richtlinien einhältst. Sobald dein Kanalverlauf ausreicht, werden weitere Funktionen automatisch für dich aktiviert. (Bei dieser Option muss ein Creator in der Regel 2 Monate lang aktiv sein.)_ [^1]
 
 - **Wie lange werden meine Daten gespeichert?**
 * Daten zur Identitätsbestätigung werden nach spätestens
@@ -380,7 +380,25 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 - .
 
 
+[^1]
+<table border=“0“>
+ <tr border=“0“ width=“100%”>
+   <td align=“right” width=“” >
+ <img src=/000.images/IMG_6724.jpeg alt=„id” width=„20px“ />
+</td>
+ <td align=“right” width=“” >
+ <img src=/000.images/IMG_6725.jpeg alt=„id” width=„20px“ />
+</td>
+ <td align=“right” width=“” > 
+ <img src=/000.images/IMG_6726.jpeg alt=„id” width=„20px“ />
+</td>
+ <td align=“right” width=“” >
+ <img src=/000.images/IMG_6729.jpeg alt=„id” width=„20px“ />
+</td>
+</tr>
+</table>
 
+[^2]
 <table border=“0“>
  <tr border=“0“ width=“100%”>
  <td align=“center”> 
