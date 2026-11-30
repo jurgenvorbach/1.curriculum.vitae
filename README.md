@@ -335,22 +335,6 @@ no mo connection Camera/lense ILCE to cellphone after .. period
 ### .storm32
 * worked few days normal, after that no mo (no changes, just in my apartment)
 
-### .Stuttgart 
-unterhält mit Kinderwagen Fraktion 
-* oder : wenn die Firma informiert
-* * wer Kinderwagen sieht will schwanger werden, und Daimler hatte Sekretärin zu bedauern
-- _Bhagwan Disco_
-- _FDP Parteitag_
-- _Mormonentreffen_
-- _Zeugen Jehovas_
-
-* EnBW
-* * Neuen intelligenten Stromzähler, mit Addierungsschwächen.
-  * 50% Plus an kWh/Jahr (trotz  zuvor <= 1400kWh/Jahr)
-  * ( nur 3 von 100 Appartements bekamen den alten Zähler ersetzt! Winner! )
-
-  * verbaut durch Drittfirma - EnBW fein raus
-
 ### .yahoo
 
 * multiple tries in Italy france w/ new SIM cards to create an email account: “*too many tries*”,.. sms never arrived,.. ,.. et.al
@@ -380,6 +364,33 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 * Daten zur Identitätsbestätigung werden nach spätestens
 2 Jahren automatisch gelöscht, oft aber früher.
 
+<hr/>
+
+### .Bremen
+
+### .Frankfurt
+### .Hamburg 
+### .Köln
+
+### .München 
+### .Stuttgart 
+unterhält mit Kinderwagen Fraktion 
+* oder : wenn die Firma informiert
+* * wer Kinderwagen sieht will schwanger werden, und Daimler hatte Sekretärin zu bedauern
+- _Bhagwan Disco_
+- _FDP Parteitag_
+- _Mormonentreffen_
+- _Zeugen Jehovas_
+
+* EnBW
+* * Neuen intelligenten Stromzähler, mit Addierungsschwächen.
+  * 50% Plus an kWh/Jahr (trotz  zuvor <= 1400kWh/Jahr)
+  * ( nur 3 von 100 Appartements bekamen den alten Zähler ersetzt! Winner! )
+
+  * verbaut durch Drittfirma - EnBW fein raus
+
+
+
 ### not a Single-Day Electrical Engineering , Marriage-Days w/ software 
 ## DEUTSCH DEMOKRATISCH STUTTGART 
 
@@ -391,7 +402,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 <hr/>
 ..
 
- [^1]: studio.youtube.com  
+[^1]: studio.youtube.com  
 <table border=“0“>
  <tr border=“0“ width=“100%”>
    <td align=“right” width=“” >
@@ -409,7 +420,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 </tr>
 </table>
 
- [^2]: die Polizei informiert:  
+[^2]: die Polizei informiert:  
 <table border=“0“>
  <tr border=“0“ width=“100%”>
  <td align=“center”> 
