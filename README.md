@@ -9,9 +9,11 @@
 <table border=“0“>
  <tr width=“100%”>
  <td align=““ width=“85%” colour=“0x000000”>
-   so-es-denn-soll:..web.will.Öffentlichkeit,.publicity.Photo.Ausweis.ID 
-  <br/> raspberry pi gehackt: pi-hole deaktiviert , will Werbung 
-  <br/> Stuttgart: Privatbriefkästen sind öffentliches Gut </td>
+   so-es-denn-soll-und-will: ..web.will.Öffentlichkeit,.publicity.Photo.Ausweis.ID 
+  <br/> <b>Stuttgart:</b>
+  <br/> * raspberry pi gehackt: pi-hole deaktiviert , will Werbung 
+  <br/> * Privatbriefkästen sind öffentliches Gut 
+ </td>
  <td align=“right” width=“” >
  <img src=/000.images/IMG_6693.jpeg alt=„id” width=„20px“ />
 </td>
@@ -25,16 +27,16 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
 
  .uni
  - Institut Plasmaforschung :
- - * stets verschlossene Türen bei Suche nach Semesterarbeit 
+   * stets verschlossene Türen bei Suche nach Semesterarbeit 
  - INÜ :
- - * nach Anmeldung am Prüfungsamt wurde zugesagte Arbeit anderweitig vergeben, kein Wechsel möglich 
+   * nach Anmeldung am Prüfungsamt wurde zugesagte Arbeit anderweitig vergeben, kein Wechsel möglich 
    
  .asel
  
   - 1996 ASEL ASD
   - 2001 ASEL OND
   - 2005 ASEL THALES RSS
-  - * Applied-for: PhD WiMAX 
+    * Applied-for: PhD WiMAX 
 
 .club66
  - ein Muss für AL, PL, und Vorgesetzte 
@@ -43,14 +45,15 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
 <small>
 - _* is your partner for complex electronic projects and offers an innovative portfolio of smart technology products and solutions in combination with professional electronic design & lifetime services such as
 
-- top100 Arbeitgeber
-  * kununu : server configuration errors [kununu](https://www.kununu.com/de/tes-electronic-solutions4)
+- **top100 Arbeitgeber**
+  * [kununu](https://www.kununu.com/de/tes-electronic-solutions4) server configuration errors,.. on inputs/uploads 
 
-* * Electronics System design
-* * ASIC and FPGA design
-* * Embedded Software design
-* * Embedded Hardware design
-* * RF/Microwave/Antenna design
+* .fields
+  * Electronics System design
+  * ASIC and FPGA design
+  * Embedded Software design
+  * Embedded Hardware design
+  * RF/Microwave/Antenna design
 
 
    _*’ technology is integrated and proven in millions of products in all industry segments and enables you to develop your projects on target supported by a large team of skilled engineers.
@@ -405,6 +408,7 @@ unterhält mit Kinderwagen Fraktion
 ..
 
 [^1]:studio.youtube.com  
+(table1:)  
 <table border=“0“>
  <tr border=“0“ width=“100%”>
    <td align=“right” width=“” >
@@ -423,6 +427,7 @@ unterhält mit Kinderwagen Fraktion
 </table>
 
 [^2]:die Polizei informiert:  
+(table2:)  
 <table border=“0“>
  <tr border=“0“ width=“100%”>
  <td align=“center”> 
@@ -434,12 +439,10 @@ unterhält mit Kinderwagen Fraktion
 </tr>
 </table>
 
-[^3]: ..  
-A software design pattern describes a reusable solution to a commonly needed behavior in software. A design pattern is not a rigid structure to be copied directly into source code. Rather, it is a description of and a template for solving a particular type of problem that can be used in many different contexts, including different programming languages and computing platforms. Design patterns can be viewed as formalized best practices that the programmer may use to solve common problems when designing software.  
+[^3]: A software design pattern describes a reusable solution to a commonly needed behavior in software. A design pattern is not a rigid structure to be copied directly into source code. Rather, it is a description of and a template for solving a particular type of problem that can be used in many different contexts, including different programming languages and computing platforms. Design patterns can be viewed as formalized best practices that the programmer may use to solve common problems when designing software.  
  Object-oriented design patterns typically show relationships and interactions between classes or objects, without specifying the final application classes or objects that are involved. Patterns that imply mutable state may be unsuited for functional programming languages. Some patterns can be rendered unnecessary in languages that have built-in support for solving the problem they are trying to solve, and object-oriented patterns are not necessarily suitable for non-object-oriented languages.
 
-[^4]: 4th.  
-* RailPi (o RailPi 2.0) è un contenitore per guida DIN e una scheda di espansione industriale progettata per schede come Raspberry Pi 3 e ODROID-C2, pensata per applicazioni industriali e di automazione.
+[^4]: RailPi (o RailPi 2.0) è un contenitore per guida DIN e una scheda di espansione industriale progettata per schede come Raspberry Pi 3 e ODROID-C2, pensata per applicazioni industriali e di automazione.
 Caratteristiche principali note di RailPi 2.0:
 • Montaggio: contenitore per guida DIN con scheda di espansione industriale.
 • Uscite digitali: 4 uscite digitali protette contro i cortocircuiti, compatibili con PWM e dotate di diodo per carichi induttivi (come i relè).
