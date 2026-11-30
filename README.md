@@ -379,8 +379,9 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 - == http://leben-ohne-deutsche-staatsbürgerschaft.de = 
 - .
 
+<hl/><hl/>
 
-[^1]
+[^1]:
 <table border=“0“>
  <tr border=“0“ width=“100%”>
    <td align=“right” width=“” >
@@ -398,7 +399,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 </tr>
 </table>
 
-[^2]
+[^2]:
 <table border=“0“>
  <tr border=“0“ width=“100%”>
  <td align=“center”> 
