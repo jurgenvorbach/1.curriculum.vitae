@@ -1,6 +1,8 @@
 # 1.curriculum.vitae
 ## .
-### .. wie das leben einem spielt, Faust/Goethe , Schillers Glocke
+### preface 
+  * .. wie das leben einem spielt, Faust/Goethe , Schillers Glocke
+  * .. Der Hauptmann von Köpenick 
 
 (_locked-out_) LinkedIn: Vorbach DEUTSCHLAND AG
 
@@ -385,9 +387,11 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 - == http://leben-ohne-deutsche-staatsbürgerschaft.de = 
 - .
 
-<hr/><hr/>
+<hr/>
+<hr/>
+..
 
-[^1]: ..  
+ [^1]: studio.youtube.com  
 <table border=“0“>
  <tr border=“0“ width=“100%”>
    <td align=“right” width=“” >
@@ -405,7 +409,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 </tr>
 </table>
 
-[^2]: ..  
+ [^2]: die Polizei informiert:  
 <table border=“0“>
  <tr border=“0“ width=“100%”>
  <td align=“center”> 
@@ -420,3 +424,6 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 [^3]: ..  
 A software design pattern describes a reusable solution to a commonly needed behavior in software. A design pattern is not a rigid structure to be copied directly into source code. Rather, it is a description of and a template for solving a particular type of problem that can be used in many different contexts, including different programming languages and computing platforms. Design patterns can be viewed as formalized best practices that the programmer may use to solve common problems when designing software.  
  Object-oriented design patterns typically show relationships and interactions between classes or objects, without specifying the final application classes or objects that are involved. Patterns that imply mutable state may be unsuited for functional programming languages. Some patterns can be rendered unnecessary in languages that have built-in support for solving the problem they are trying to solve, and object-oriented patterns are not necessarily suitable for non-object-oriented languages.
+
+ [^4]: 4th
+ [^5]: 5th
