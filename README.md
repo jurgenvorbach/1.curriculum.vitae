@@ -125,12 +125,13 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
 * * A dedicated and highly driven Senior Director with 20+ years of experience and a proven track record of strategic leadership, technological innovation, and cross-functional team management. Broad technical knowledge, strong business acumen, and demonstrated critical thinking and problem-solving competencies acquired over a career which encompassed key roles in several start-ups, founding a successful entrepreneurial venture, and senior positions in a leading Fortune 500 tech company. Extensive experience with chip and system architecture, software development, product strategy development and implementation, and successful management of several product designs from conception to completion.
 
 .hobbies to talk about
-  * no time left so far - overtime required
-  * railPi[^4] 
-  * to talk about / talkies
+  * **no time left so far** - overtime required
+  * railPi[^4] far future after retirement 😆
+  * **to talk about / talkies**
     * Caterham: Superseven
     * AC Shelby Cobra 527
-    * embedded : ESP32, ARDUINO, RP2040, Pi3b-5+
+    * embedded ?:
+      * ESP32, ARDUINO, RP2040, Pi3b-5+
 
 
     
@@ -144,7 +145,7 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
 - Korg Wavestation
 - Korg Wavestate
 - Korg M1
-- Roland ..
+- Roland D50 
 - Yamaha DX7
 
   
@@ -164,7 +165,7 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
 
 ## .stuttgart
 
-- wohneigentum
+- Wohneigentum
   * alle Wohnungseigentümer die sich im Beirat engagiert hatten um Kosten/Ausgaben zu begrenzen sind kurz darauf an Krebs/Cancer verstorben
   * der letzte Hausverwalter an einem Herzinfarkt
   * inzw hat eine Bosch nahe Bank dies übernommen
@@ -189,7 +190,7 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
   * Audi
   * Porsche
   * Bosch 
-  *  Adobe IBM MICROSOFT HP et.al
+  *  Adobe/PS /LR IBM MICROSOFT HP et.al
 
 - Hausdurchsuchung bei Eltern bzgl. Software
   * Microsoft Windows & Cinema 4D
@@ -202,7 +203,7 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
 - wenn dir als Kind in der Straßenbahn jmd sein Würstchen wienert und die Geschenke verspricht wenn man mitkommt.. ist es Stuttgart!
 
 ## .Generalbundesanwaltschaft 2010
-… sent a photographer …
+… a photographer passed by …
 
 ## .StA 
 
@@ -330,9 +331,9 @@ no mo connection to table and cellphone via wifi
 ### .kununu
 Server KONFIGURATIONSFEHLER 
   
-### .LinkedIn
+### .linkedIn
 
-* requires passport upload. persona-ID 
+* requires passport upload. persona-ID
 
 ### .sony
 no mo connection Camera/lense ILCE to cellphone after .. period
@@ -344,7 +345,7 @@ no mo connection Camera/lense ILCE to cellphone after .. period
 
 * multiple tries in Italy france w/ new SIM cards to create an email account: “*too many tries*”,.. sms never arrived,.. ,.. et.al
 
-### .YouTube 
+### .youTube 
 
 * yt-dlp
 *  2 Timelapse videos offline (motobiking italien)
@@ -371,6 +372,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 <hr/>
 
+### .Berlin
 ### .Bremen
 
 ### .Frankfurt
@@ -381,7 +383,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 ### .Stuttgart 
 unterhält mit Kinderwagen Fraktion 
 * oder : wenn die Firma informiert
-* * wer Kinderwagen sieht will schwanger werden, und Daimler hatte Sekretärin zu bedauern
+  * „*wer Kinderwagen sieht will schwanger werden*“, und Daimler hatte Sekretärin zu bedauern
 - _Bhagwan Disco_
 - _FDP Parteitag_
 - _Mormonentreffen_
@@ -397,6 +399,8 @@ unterhält mit Kinderwagen Fraktion
 
 
 ### not a Single-Day Electrical Engineering , Marriage-Days w/ software 
+
+
 ## DEUTSCH DEMOKRATISCH STUTTGART [^2]
 
 - ===  http://geboren-in-schwaben.de/stuttgart  ===
@@ -451,6 +455,4 @@ Caratteristiche principali note di RailPi 2.0:
 (Nota: se invece cercavi progetti o termini simili, esistono anche PI-Rail, un sistema Wi-Fi per il controllo di ferrovie in miniatura, o ricerche accademiche sui "road-rail PI hub" nel trasporto intermodale.)
 Se mi indichi quale contesto ti interessa (ad esempio automazione industriale con Raspberry Pi, modellismo ferroviario o logistica intermodale) posso darti dettagli più mirati.
 
- 
-
- [^5]: 5th
+ [^5]:th
