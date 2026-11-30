@@ -42,7 +42,8 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
 <small>
 - _* is your partner for complex electronic projects and offers an innovative portfolio of smart technology products and solutions in combination with professional electronic design & lifetime services such as
 
-- top100 Arbeitgeber 
+- top100 Arbeitgeber
+  * kununu : server configuration errors [kununu](https://www.kununu.com/de/tes-electronic-solutions4)
 
 * * Electronics System design
 * * ASIC and FPGA design
@@ -61,7 +62,6 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
 * 2016/17 HH :: SEO/ Senior Engineer 
 * 2018/19 M R-S GUI Radio.mil
 * 2020/21 U S :: PL MGR Telefunken Radio.mil
-* kununu.de: SERVER KONFIGURATIONSFEHLER
 * 2022/.. (I)
 * 2023/.. /10 (FR) STrpz
 
