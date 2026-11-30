@@ -8,7 +8,8 @@
 
 <table border=“0“>
  <tr width=“100%”>
- <td align=““ width=“85%” colour=“0x000000”> so-es-denn-will:..web.will.Öffentlichkeit,.publicity.Photo.Ausweis.ID 
+ <td align=““ width=“85%” colour=“0x000000”>
+   so-es-denn-soll:..web.will.Öffentlichkeit,.publicity.Photo.Ausweis.ID 
   <br/> raspberry pi gehackt: pi-hole deaktiviert , will Werbung 
   <br/> Stuttgart: Privatbriefkästen sind öffentliches Gut </td>
  <td align=“right” width=“” >
@@ -122,6 +123,7 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
 
 .hobbies to talk about
   * no time left so far - overtime required
+  * railPi[^4] 
   * to talk about / talkies
     * Caterham: Superseven
     * AC Shelby Cobra 527
@@ -358,7 +360,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 - [ ] **Baue nach und nach deinen Kanalverlauf aus**
 
- * _Du kannst deinen Kanalverlauf ausbauen, indem du YouTube weiter nutzt und unsere Community-Richtlinien einhältst. Sobald dein Kanalverlauf ausreicht, werden weitere Funktionen automatisch für dich aktiviert. (Bei dieser Option muss ein Creator in der Regel 2 Monate lang aktiv sein.)_ [^1]
+ * _Du kannst deinen Kanalverlauf ausbauen, indem du YouTube weiter nutzt und unsere Community-Richtlinien einhältst. Sobald dein Kanalverlauf ausreicht, werden weitere Funktionen automatisch für dich aktiviert. (Bei dieser Option muss ein Creator in der Regel 2 Monate lang aktiv sein.[^1])_
 
 - **Wie lange werden meine Daten gespeichert?**
 * Daten zur Identitätsbestätigung werden nach spätestens
@@ -392,7 +394,7 @@ unterhält mit Kinderwagen Fraktion
 
 
 ### not a Single-Day Electrical Engineering , Marriage-Days w/ software 
-## DEUTSCH DEMOKRATISCH STUTTGART 
+## DEUTSCH DEMOKRATISCH STUTTGART [^2]
 
 - ===  http://geboren-in-schwaben.de/stuttgart  ===
 - == http://leben-ohne-deutsche-staatsbürgerschaft.de = 
@@ -402,7 +404,7 @@ unterhält mit Kinderwagen Fraktion
 <hr/>
 ..
 
-[^1]: studio.youtube.com  
+[^1]:studio.youtube.com  
 <table border=“0“>
  <tr border=“0“ width=“100%”>
    <td align=“right” width=“” >
@@ -420,7 +422,7 @@ unterhält mit Kinderwagen Fraktion
 </tr>
 </table>
 
-[^2]: die Polizei informiert:  
+[^2]:die Polizei informiert:  
 <table border=“0“>
  <tr border=“0“ width=“100%”>
  <td align=“center”> 
@@ -436,5 +438,16 @@ unterhält mit Kinderwagen Fraktion
 A software design pattern describes a reusable solution to a commonly needed behavior in software. A design pattern is not a rigid structure to be copied directly into source code. Rather, it is a description of and a template for solving a particular type of problem that can be used in many different contexts, including different programming languages and computing platforms. Design patterns can be viewed as formalized best practices that the programmer may use to solve common problems when designing software.  
  Object-oriented design patterns typically show relationships and interactions between classes or objects, without specifying the final application classes or objects that are involved. Patterns that imply mutable state may be unsuited for functional programming languages. Some patterns can be rendered unnecessary in languages that have built-in support for solving the problem they are trying to solve, and object-oriented patterns are not necessarily suitable for non-object-oriented languages.
 
- [^4]: 4th
+[^4]: 4th.  
+* RailPi (o RailPi 2.0) è un contenitore per guida DIN e una scheda di espansione industriale progettata per schede come Raspberry Pi 3 e ODROID-C2, pensata per applicazioni industriali e di automazione.
+Caratteristiche principali note di RailPi 2.0:
+• Montaggio: contenitore per guida DIN con scheda di espansione industriale.
+• Uscite digitali: 4 uscite digitali protette contro i cortocircuiti, compatibili con PWM e dotate di diodo per carichi induttivi (come i relè).
+• Ingressi: 2 ingressi optoisolati e limitati in corrente, conformi allo standard S0 per contatori a impulsi o contatori di corrente.
+• Interfacce: interfaccia RS485 e bus 1-Wire posizionato sul fronte.
+(Nota: se invece cercavi progetti o termini simili, esistono anche PI-Rail, un sistema Wi-Fi per il controllo di ferrovie in miniatura, o ricerche accademiche sui "road-rail PI hub" nel trasporto intermodale.)
+Se mi indichi quale contesto ti interessa (ad esempio automazione industriale con Raspberry Pi, modellismo ferroviario o logistica intermodale) posso darti dettagli più mirati.
+
+ 
+
  [^5]: 5th
