@@ -482,12 +482,18 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
    <img alt="Köln" src="000.images/IMG_6862.jpeg" />
 </td></tr></table>
 
+- Brings
+   * ..
+
 ### .München 
  - ein … der Gemütlichkeit
 <table><tr width="100%"><td>
    <img alt="München" src="000.images/IMG_6858.jpeg" />
 </td></tr></table>  
 
+ - Spider Murphy gang
+    * [Das Beste](https://m.youtube.com/playlist?list=OLAK5uy_kUyLUNH_JYs92Oc2YwC3tYizg6lSOmRC0&playnext=1&index=1)
+   
 ### .Stuttgart 
 <table><tr width="100%"><td>
    <img alt="Stuttgart" src="000.images/IMG_6859.jpeg" />
