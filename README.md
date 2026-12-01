@@ -193,6 +193,9 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
    * Elektronik
    * Stereoanlage
    * Bewässerung..
+   * Raspberrypi gehackt : Pi-hole deaktiviert, Updates geblockt 
+   * Ikea homeautomation gehackt:
+     * _im Beisein_: mehrmals schnell in Folge ein-/ausgeschaltet so dass LED Strahler nicht mehr dimmen !
 
   
 
