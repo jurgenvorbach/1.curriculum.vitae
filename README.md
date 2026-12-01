@@ -404,7 +404,7 @@ Server KONFIGURATIONSFEHLER
   
 ### .linkedIn
 
-* requires passport upload. persona-ID
+* requires passport upload. persona-ID [^9]
 
 * * Linked in || s'identifier || S'inscrire
   * Procédons à une petite vérification de sécurité
@@ -571,6 +571,13 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 ..
 
 
+**linkedin** (table LinkedIn)
+[^9]: (table LinkedIn).  
+<table><tr width="100%"><td>
+ <img alt="1" src="000.images/li/IMG_6919.jpeg" /> </td><td>
+ <img alt="2" src="000.images/li/IMG_6920.jpeg" /> </td><td>
+ <img alt="3" src="000.images/li/IMG_6921.jpeg" />
+</td></tr></table>
 
 **youtube**
 <table>
