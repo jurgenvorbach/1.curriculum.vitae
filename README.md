@@ -506,6 +506,9 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
  - _Mormonentreffen_
  - _Zeugen Jehovas_
 
+* **Karstadt**
+  * Casio Navihawk  lag nach Batteriewechsel 2+ Jahre im Regal, zum neuen Batterie wechsel meinte das Haus : _“Uhrwerk defekt“_ 🤔😂🙃
+
 * **EnBW**
 * * Neuen intelligenten Stromzähler, mit Addierungsschwächen.
   * 50% Plus an kWh/Jahr (trotz  zuvor <= 1400kWh/Jahr)
