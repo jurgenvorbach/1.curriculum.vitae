@@ -295,6 +295,10 @@ not worth the time for an application
  - Stiftung: „wir leben den Geist von Robert Bosch“
  - Bismarck: „wir, icke und die juten..“
 
+
+<hr/>
+
+
 ### .amazon
 
 schiebt **prime** unter
@@ -486,6 +490,8 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
    <img alt="Stuttgart" src="000.images/IMG_6859.jpeg" />
 </td></tr></table>
 
+* Wolle Kriwanek
+  
 - baut Kinderwagen : unterhält mit Kinderwagen Fraktion 
   * **oder : wenn die Firma informiert**
     * „*wer Kinderwagen sieht will schwanger werden*“, und Daimler hatte Sekretärin zu bedauern
@@ -494,7 +500,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
  - _Mormonentreffen_
  - _Zeugen Jehovas_
 
-* EnBW
+* **EnBW**
 * * Neuen intelligenten Stromzähler, mit Addierungsschwächen.
   * 50% Plus an kWh/Jahr (trotz  zuvor <= 1400kWh/Jahr)
   * ( nur 3 von 100 Appartements bekamen den alten Zähler ersetzt! Winner! )
@@ -502,6 +508,13 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
   * verbaut durch Drittfirma - EnBW fein raus
 
 
+* **Mediamarkt**
+  * Sagen D-Box für Eltern gekauft, incl 1 Jahr Testabo
+    * -> Eltern erhalten Anruf _“.. ob Sohn Videorecorder besitzt?“_
+
+* **Minol/Brunata**
+ * steigende Verdunstung am Heizkörper, trotz Inaktivität, von Jahr zu Jahr
+   * Firma antwortet mit Fachartikel: _“.. Sonneneinstrahlung..“_
 
 ### not a Single-Day Electrical Engineering , Marriage-Days w/ software 
 
@@ -516,7 +529,9 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 <hr/>
 ..
 
-[^1]:studio.youtube.com  
+
+**studio.youtube.com**
+[^1]:  
 (table1:)  
 <table border=“0“>
  <tr border=“0“ width=“100%”>
@@ -621,8 +636,8 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 </table>  
 
 
-
-[^2]:die Polizei informiert:  
+**die Polizei informiert:** 
+[^2]:  
 (table2:)  
 <table border=“0“>
  <tr border=“0“ width=“100%”>
