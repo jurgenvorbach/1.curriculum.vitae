@@ -379,6 +379,16 @@ Server KONFIGURATIONSFEHLER
 
 * requires passport upload. persona-ID
 
+* * Linked in || s'identifier || S'inscrire
+  * Procédons à une petite vérification de sécurité
+    * [x] I'm not a robot 
+* * Saisissez votre numéro de téléphone pour confirmer votre identité
+  * Sélectionner le pays
+    * [ ] France
+    * [ ] N° de téléphone
+  + ps:   _**Jamais Donné Numéro**_
+
+
 ### .sony
 no mo connection Camera/lense ILCE to cellphone after .. period
 
