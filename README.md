@@ -491,7 +491,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
    <img alt="München" src="000.images/IMG_6858.jpeg" />
 </td></tr></table>  
 
- - Spider Murphy gang
+ - Spider Murphy Gang
     * [Das Beste](https://m.youtube.com/playlist?list=OLAK5uy_kUyLUNH_JYs92Oc2YwC3tYizg6lSOmRC0&playnext=1&index=1)
    
 ### .Stuttgart 
