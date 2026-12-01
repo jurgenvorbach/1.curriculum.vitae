@@ -417,17 +417,51 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 <hr/>
 
 ### .Berlin
+
+<table><tr width="100%"><td>
+   <img alt="Berlin" src="000.images/IMG_6860.jpeg" />
+</td></tr></table>
+
 ### .Bremen
+<table><tr width="100%"><td>
+   <img alt="Bremen" src="000.images/IMG_6855.jpeg" />
+</td></tr></table>
+
+### .Dresden
+<table><tr width="100%"><td>
+   <img alt="Dresden" src="000.images/IMG_6857.jpeg" />
+</td></tr></table>
+
 
 ### .Frankfurt
+
+<table><tr width="100%"><td>
+   <img alt="Frankfurt" src="000.images/IMG_6856.jpeg" />
+</td></tr></table>
+
 ### .Hamburg 
+
+<table><tr width="100%"><td>
+   <img alt="Hamburg" src="000.images/IMG_6854.jpeg" />
+</td></tr></table>
+
 ### .Köln
+
+<table><tr width="100%"><td>
+   <img alt="Köln" src="000.images/IMG_6780.jpeg" />
+</td></tr></table>
 
 ### .München 
  - ein … der Gemütlichkeit
-   
+<table><tr width="100%"><td>
+   <img alt="München" src="000.images/IMG_6858.jpeg" />
+</td></tr></table>  
+
 ### .Stuttgart 
-unterhält mit Kinderwagen Fraktion 
+<table><tr width="100%"><td>
+   <img alt="Stuttgart" src="000.images/IMG_6859.jpeg" />
+</td></tr></table>
+- but Kinderwagen : unterhält mit Kinderwagen Fraktion 
 * oder : wenn die Firma informiert
   * „*wer Kinderwagen sieht will schwanger werden*“, und Daimler hatte Sekretärin zu bedauern
 - _Bhagwan Disco_
