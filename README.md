@@ -388,6 +388,10 @@ for better life : let others „don’t be evil“
 ### .gopro 
 no mo connection to table and cellphone via wifi 
 
+### .hanseatic bank
+
+Weigert sich Geld zurück zu buchen 
+
 ### .Instagram 
 
 * required selfie upload for new account, fantasy email and name !❗️
@@ -411,12 +415,22 @@ Server KONFIGURATIONSFEHLER
     * [ ] N° de téléphone
   + ps:   _**Jamais Donné Numéro**_
 
+### .MuchBetter Litauen 
+Wegen Geldwäsche außer Verkehr, am Tag nachdem ich ca 100€ aufgeladen hatte. nach 3 Jahren noch kein Geld zurück 
 
+### . Santander Bank
+beendet NFC Funktion auf EV Karte, blockt Wochen später Karte komplett. Überweisungen per Handy auf andere CC möglich, bis Handy gestohlen wird. 
+* kein Support per Mail
+* keine Antworten auf Fragen zu neuer EC Karte
+* komplett keine Antworten mehr
 ### .sony
 no mo connection Camera/lense ILCE to cellphone after .. period
 
 ### .storm32
 * worked few days normal, after that no mo (no changes, just in my apartment)
+
+### .sumup
+weigert sich Geld zurück zu buchen 
 
 ### .yahoo
 
@@ -473,11 +487,17 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
    <img alt="Frankfurt" src="000.images/IMG_6856.jpeg" />
 </td></tr></table>
 
+* Snap
+  * .. rhythm is
+
 ### .Hamburg 
 
 <table><tr width="100%"><td>
    <img alt="Hamburg" src="000.images/IMG_6854.jpeg" />
 </td></tr></table>
+
+* Fettes Brot
+  * [Nordisch by Nature](https://m.youtube.com/watch?v=KfWyo2mqXnw&list=RDKfWyo2mqXnw)
 
 ### .Köln
 
