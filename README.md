@@ -36,6 +36,8 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
   - 1996 ASEL ASD
   - 2001 ASEL OND
   - 2005 ASEL THALES RSS
+  - * Kollege betreibt Premiere-key-Server im Ausland, wird promoted
+    * * _Polizei wartet bestimmt schon auf neue Klienten_
     * Applied-for: PhD WiMAX 
 
 .club66
@@ -293,6 +295,10 @@ not worth the time for an application
  - Stiftung: „wir leben den Geist von Robert Bosch“
  - Bismarck: „wir, icke und die juten..“
 
+### .amazon
+
+schiebt **prime** unter
+
 ### .apple
 
 - iPhone Pro
@@ -308,6 +314,14 @@ Reset Apple Watch and pair again.
 ### .archos
 - Software Update: some codecs missing, some videos did not play anymore
 - -> Apple: macOS , no mo windows-codecs
+
+### .eBay 
+* nach Kauf von Produkt und Zahlung per PayPal:
+* * Produkt, Händler und komplette Historie verschwindet auf eBay
+  * paypal Käuferschutz :
+  * * 1st: _“.. 4 Wochen zu warten aus Kulanzgründen, .. evtl. Nachsendung“_
+    * 2nd: nach 4 Wochen: _“.. innerhalb von 4 Wochen einzureichen..“
+    * **Fazit**: niemals Eingabe-/ Kontaktmöglichkeit vorhanden , eBay Geld gemacht!😂
 
 ### .eyeem
 * corrupt, bankrupt, sold to including uploaded fotos
