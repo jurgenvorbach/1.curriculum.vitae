@@ -74,10 +74,10 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
 .motivation 
 - C++
 - *Grady Booch* is an American software engineer, best known for developing the Unified Modeling Language with Ivar Jacobson and James Rumbaugh. 
-- *The Standard Template Library* was a software library originally designed by Alexander Stepanov for the C++ programming language that influenced many parts of the C++ Standard Library, though no longer is actively maintained and is now mostly integrated into the C++ standard library itself. It provides four components called algorithms, containers, functors, and iterators 
+- *The Standard Template Library* was a software library originally designed by Alexander Stepanov for the C++ programming language that influenced many parts of the C++ Standard Library, though no longer is actively maintained and is now mostly integrated into the C++ standard library itself. It provides four components called algorithms, containers, functors, and iterators .[^6]
 - Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides, with a foreword by Grady Booch
 - *Design Patterns* : Elements of Reusable Object-Oriented Software (1994) is a software engineering book describing software design patterns. The book was written by Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides, with a foreword by Grady Booch. The book is divided into two parts, with the first two chapters exploring the capabilities and pitfalls of object-oriented programming, and the remaining chapters describing 23 classic software design patterns. The book includes examples in C++ and Smalltalk. [^3]
-- *The Boost C++ Libraries* (also known simply as Boost) are a set of libraries for the C++ programming language that provides support for tasks and structures such as linear algebra, pseudorandom number generation, multithreading, image processing, regular expressions, and unit testing. It currently contains 170 individual libraries.
+- *The Boost C++ Libraries* (also known simply as Boost) are a set of libraries for the C++ programming language that provides support for tasks and structures such as linear algebra, pseudorandom number generation, multithreading, image processing, regular expressions, and unit testing. It currently contains 170 individual libraries. [^5]
 - Qt (/ˈkjuːt/ pronounced "cute"[7][8]) is a cross-platform application development framework for creating graphical user interfaces as well as cross-platform applications that run on various software and hardware platforms such as Linux, Windows, macOS, Android or embedded systems
 
 .jobdescription
@@ -683,4 +683,13 @@ Caratteristiche principali note di RailPi 2.0:
 (Nota: se invece cercavi progetti o termini simili, esistono anche PI-Rail, un sistema Wi-Fi per il controllo di ferrovie in miniatura, o ricerche accademiche sui "road-rail PI hub" nel trasporto intermodale.)
 Se mi indichi quale contesto ti interessa (ad esempio automazione industriale con Raspberry Pi, modellismo ferroviario o logistica intermodale) posso darti dettagli più mirati.
 
- [^5]:th
+[^5]: All of the Boost libraries are licensed under the Boost Software License, designed to allow Boost to be used with both free and proprietary software projects.[4] Boost is used complementary with the C++ Standard Library to supplement its features. Many of Boost's founders are on the C++ standards committee, and several Boost libraries have been accepted for incorporation into the C++ Technical Report 1, the C++11 standard (e.g. smart pointers, threads, regular expressions, random number generation, rational arithmetic (ratio), tuples)[5][6] and the C++17 standard (e.g. file system API, any types, option types, variant types, and string views).[7]
+ The Boost community emerged around 1998, when the first version of the standard was released. It has grown continuously since then and now plays a big role in the standardization of C++. Even though there is no formal relationship between the Boost community and the standardization committee, some of the developers are active in both groups.
+
+ [^6]: The STL provides a set of common classes for C++, such as containers and associative arrays, that can be used with any built-in type or user-defined type that supports some elementary operations (such as copying and assignment). STL algorithms are independent of containers, which significantly reduces the complexity of the library.
+ The STL achieves its results through the use of templates. This approach provides compile-time polymorphism that is often more efficient than traditional run-time polymorphism. Modern C++ compilers are tuned to minimize abstraction penalties arising from heavy use of the STL.
+ The STL was created as the first library of generic algorithms and data structures for C++, with four ideas in mind: generic programming, abstractness without loss of efficiency, the Von Neumann computation model,[2] and value semantics.
+ The STL and the C++ Standard Library are two distinct entities[3], though sometimes the parts of the C++ Standard Library directly influenced/inherited from the STL are called "the STL".
+
+ [^7]: 7th
+
