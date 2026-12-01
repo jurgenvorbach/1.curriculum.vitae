@@ -182,17 +182,17 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
     * Sprengkörper findet Eingang zu Postfach
 
 
-- Zuviel Ärger mit Scien/tology , nicht nur im Briefkasten
-  * Träume in Farbe (nur in meiner Whg), „*mitten drin statt nur dabei*“
+  * Zuviel Ärger mit Scien/tology , nicht nur im Briefkasten
+    * Träume in Farbe (nur in meiner Whg), „*mitten drin statt nur dabei*“
 
-- Privat-Briefkästen sind öffentliches Gut (der Nachbarn)
+  * Privat-Briefkästen sind öffentliches Gut (der Nachbarn)
     
 - Wohnung, Schäden in Abwesenheit
    * Apple Beats Pro
    * GoPro
    * Elektronik
    * Stereoanlage
-   * Bewässerung..
+   * Bewässerung.. & Pflanzensterben : Bambus, Palmen, Cocos
    * Raspberrypi gehackt : Pi-hole deaktiviert, Updates geblockt 
    * Ikea homeautomation gehackt:
      * _im Beisein_: mehrmals schnell in Folge ein-/ausgeschaltet so dass LED Strahler nicht mehr dimmen !
@@ -223,7 +223,7 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
   * Innenraum Drehregler fällt ab
 
 - ansonsten informieren Kollegen was man zu kaufen hat
-- .. cellphone dji Nokia 
+  - .. cellphone dji Nokia 
 
   
 - Debis
@@ -429,9 +429,10 @@ no mo connection Camera/lense ILCE to cellphone after .. period
 *  * et.al https://m.youtube.com/@notimetolose.timelapse9251
  
 ### .studio.YouTube.com
-Erweiterte Funktionen hinzufügen
+_Erweiterte Funktionen hinzufügen_
+
 Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Genehmigung dauert normalerweise nur ein paar Stunden.
-*[Weitere Informationen](https://studio.youtube.com)*
+*[Weitere Informationen](https://studio.youtube.com)* [^1]
 
 - [x] Nimm ein 6-sekündiges Video von dir auf
 
@@ -439,7 +440,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 - [ ] **Baue nach und nach deinen Kanalverlauf aus**
 
- * _Du kannst deinen Kanalverlauf ausbauen, indem du YouTube weiter nutzt und unsere Community-Richtlinien einhältst. Sobald dein Kanalverlauf ausreicht, werden weitere Funktionen automatisch für dich aktiviert. (Bei dieser Option muss ein Creator in der Regel 2 Monate lang aktiv sein.[^1])_
+ * _Du kannst deinen Kanalverlauf ausbauen, indem du YouTube weiter nutzt und unsere Community-Richtlinien einhältst. Sobald dein Kanalverlauf ausreicht, werden weitere Funktionen automatisch für dich aktiviert. (Bei dieser Option muss ein Creator in der Regel 2 Monate lang aktiv sein.)_
 
 - **Wie lange werden meine Daten gespeichert?**
 * Daten zur Identitätsbestätigung werden nach spätestens
@@ -483,7 +484,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 </td></tr></table>
 
 - Brings
-   * ..
+   * super jeile zick
 
 ### .München 
  - ein … der Gemütlichkeit
@@ -547,26 +548,6 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 <hr/>
 ..
 
-
-**studio.youtube.com**
-[^1]:  
-(table1:)  
-<table border=“0“>
- <tr border=“0“ width=“100%”>
-   <td align=“right” width=“” >
- <img src=/000.images/IMG_6724.jpeg alt=„id” width=„20px“ />
-</td>
- <td align=“right” width=“” >
- <img src=/000.images/IMG_6725.jpeg alt=„id” width=„20px“ />
-</td>
- <td align=“right” width=“” > 
- <img src=/000.images/IMG_6726.jpeg alt=„id” width=„20px“ />
-</td>
- <td align=“right” width=“” >
- <img src=/000.images/IMG_6729.jpeg alt=„id” width=„20px“ />
-</td>
-</tr>
-</table>
 
 
 **youtube**
@@ -654,9 +635,31 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 </table>  
 
 
+**studio.youtube.com** (table1:)
+
+[^1]: (table1:). 
+<table border=“0“>
+ <tr border=“0“ width=“100%”>
+   <td align=“right” width=“” >
+ <img src=/000.images/IMG_6724.jpeg alt=„id” width=„20px“ />
+</td>
+ <td align=“right” width=“” >
+ <img src=/000.images/IMG_6725.jpeg alt=„id” width=„20px“ />
+</td>
+ <td align=“right” width=“” > 
+ <img src=/000.images/IMG_6726.jpeg alt=„id” width=„20px“ />
+</td>
+ <td align=“right” width=“” >
+ <img src=/000.images/IMG_6729.jpeg alt=„id” width=„20px“ />
+</td>
+</tr>
+</table>
+
+
 **die Polizei informiert:** 
-[^2]:  
-(table2:)  
+(table2:)
+
+[^2]: (table2:). 
 <table border=“0“>
  <tr border=“0“ width=“100%”>
  <td align=“center”> 
