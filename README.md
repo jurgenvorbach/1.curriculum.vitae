@@ -430,6 +430,55 @@ unterhält mit Kinderwagen Fraktion
 </tr>
 </table>
 
+<table>
+  
+ <tr width=“100%”> <td>
+  <img alt="" src="000.images/yt/IMG_6780.jpeg" />
+ </td> <td>
+  <img alt="" src="000.images/yt/IMG_6781.jpeg" />
+ </td> <td>
+  <img alt="" src="000.images/yt/IMG_6782.jpeg" />
+ </td> <td>
+  <img alt="" src="000.images/yt/IMG_6783.jpeg" />
+ </td> <td>
+  <img alt="" src="000.images/yt/IMG_6784.jpeg" />
+ </td> </tr>
+  
+   
+ <tr> <td>  
+   <img alt=“” src="000.images/yt/IMG_6785.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/yt/IMG_6786.jpeg" />   
+  </td> <td> 
+   <img alt="" src="000.images/yt/IMG_6787.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/yt/IMG_6788.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/yt/IMG_6789.jpeg" />
+  </td> </tr>
+
+   <tr> <td>
+   <img alt="" src="000.images/yt/IMG_6790.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/yt/IMG_6791.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/yt/IMG_6792.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/yt/IMG_6783.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/yt/IMG_6794.jpeg" />
+  </td> </tr>
+   
+ <tr> <td>  
+   <img alt="" src="000.images/yt/IMG_6795.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/yt/IMG_6796.jpeg" />
+  </td> </tr>
+ 
+</table>  
+
+
+
 [^2]:die Polizei informiert:  
 (table2:)  
 <table border=“0“>
