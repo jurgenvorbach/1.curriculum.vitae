@@ -39,7 +39,7 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
     * Applied-for: PhD WiMAX 
 
 .club66
- - ein Muss für AL, PL, und Vorgesetzte 
+ - a-Must-have for all : AL, PL, und Vorgesetzte 
 
 .tes
 <small>
@@ -140,6 +140,12 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
   * DLD -> SuSe -> Ubuntu, RaspberrOS, et.al.
   * macOS
 
+.literature 
+  * Fermat
+  * G.Lehner Theorie der F
+  * Bronstein Taschenbuch der
+
+    
 .music
 
 - Korg Wavestation
@@ -169,12 +175,50 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
   * alle Wohnungseigentümer die sich im Beirat engagiert hatten um Kosten/Ausgaben zu begrenzen sind kurz darauf an Krebs/Cancer verstorben
   * der letzte Hausverwalter an einem Herzinfarkt
   * inzw hat eine Bosch nahe Bank dies übernommen
+  * Sanierung :
+    * Fassadenverkleidung fällt von der Wand
+    * Sprengkörper findet Eingang zu Postfach
+
 
 - Zuviel Ärger mit Scien/tology , nicht nur im Briefkasten
   * Träume in Farbe (nur in meiner Whg), „*mitten drin statt nur dabei*“
 
 - Privat-Briefkästen sind öffentliches Gut (der Nachbarn)
+    
+- Wohnung, Schäden in Abwesenheit
+   * Apple Beats Pro
+   * GoPro
+   * Elektronik
+   * Stereoanlage
+   * Bewässerung..
 
+  
+
+- Garage, Schäden zw ein- und ausparken an ital. Fahrzeugen
+   * Batterien
+   * Sicherungen
+   * Schrauben
+   * Scheibenwischer 
+   * Verschluss Handschuhfach
+   * „Schüsse“ auf Windschutzscheibe ( im Fahren)
+   * Verdeckverstrebung Schraube bricht
+
+- Werkstatt, Schäden nach Abholung
+  * Steckverbinder locker, Fhz bleibt unterwegs stehen
+  * Kardanwelle Tacho nicht verbunden
+  * Ersatzbatterie fällt im Ausland aus
+  * Kupplungs- / Bremshebel für falschen Fhz-Typ
+    * TÜV Einzelabnahme += 80€
+  * Verkleidungsarretierung ausgebrochen / Motorrad
+  * Ausgleichsbehälter Kühlwasser platzt
+  * .
+  * Verdeck mit Löcher
+  * Kofferraum mit Loch
+  * Motorraum Blech eingerissen
+  * Innenraum Drehregler fällt ab
+
+- ansonsten informieren Kollegen was man zu kaufen hat
+- .. cellphone dji Nokia 
 
   
 - Debis
@@ -380,6 +424,8 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 ### .Köln
 
 ### .München 
+ - ein … der Gemütlichkeit
+   
 ### .Stuttgart 
 unterhält mit Kinderwagen Fraktion 
 * oder : wenn die Firma informiert
