@@ -143,7 +143,7 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
   * macOS
 
 .literature 
-  * Fermat
+  * Fermat [^7]
   * G.Lehner Theorie der F
   * Bronstein Taschenbuch der
 
@@ -691,5 +691,9 @@ Se mi indichi quale contesto ti interessa (ad esempio automazione industriale co
  The STL was created as the first library of generic algorithms and data structures for C++, with four ideas in mind: generic programming, abstractness without loss of efficiency, the Von Neumann computation model,[2] and value semantics.
  The STL and the C++ Standard Library are two distinct entities[3], though sometimes the parts of the C++ Standard Library directly influenced/inherited from the STL are called "the STL".
 
- [^7]: 7th
-
+ [^7]: Der Große Fermatsche Satz besagt, dass die n-te Potenz einer positiven ganzen Zahl nicht in die Summe zweier ebensolcher Potenzen zerlegt werden kann, wenn 
+n größer als 2 ist: a^n + b^n != C ^n wobei n, a,b,c positive ganze Zahlen sind. Die Gleichung wird auch Fermat-Gleichung genannt.
+ Der Große Fermatsche Satz wurde im 17. Jahrhundert von Pierre de Fermat formuliert, aber erst 1994 von Andrew Wiles bewiesen. Als schlüssiger Höhepunkt für den Beweis gilt die Zusammenarbeit von Wiles mit Richard Taylor, die sich neben dem endgültigen Beweis durch Wiles in einer gleichzeitigen Veröffentlichung eines Teilbeweises von beiden, Wiles und Taylor, als gemeinsame Autoren niedergeschlagen hat.
+ Der Große Fermatsche Satz gilt in vielerlei Hinsicht als ungewöhnlich. Seine Aussage ist, trotz der Schwierigkeiten, die sich bei seinem Beweis ergaben, auch für Laien leicht verständlich. Es dauerte mehr als 350 Jahre und war eine Geschichte der gescheiterten Versuche, an denen sich seit Leonhard Euler zahlreiche führende Mathematiker wie etwa Ernst Eduard Kummer beteiligt haben. Zahlreiche teils romantische, teils dramatische, aber auch tragische Episoden dieser Geschichte haben ihn weit über den Kreis der Mathematiker hinaus populär gemacht.
+ Der schließlich erbrachte Beweis, an dessen Vorarbeiten neben Wiles und Taylor auch Gerhard Frey, Jean-Pierre Serre, Barry Mazur und Ken Ribet beteiligt waren, gilt als Höhepunkt der Mathematik des 20. Jahrhunderts.
+ 
