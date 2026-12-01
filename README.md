@@ -491,6 +491,12 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 </td></tr></table>
 
 * Wolle Kriwanek
+  * [/Die Strossaboh](https://youtu.be/YBumE2z_Tps)
+   [/Ufo](https://m.youtube.com/watch?v=YBumE2z_Tps&list=RDYBumE2z_Tps)
+   [/I fahr Daimler](https://m.youtube.com/watch?v=MExpIp9FvkA&list=RDMExpIp9FvkA)
+   [/Herberstr](https://m.youtube.com/watch?v=MExpIp9FvkA&list=RDMExpIp9FvkA)
+   [/Reagge di uf](https://m.youtube.com/watch?v=iBhc9GNfTLI&list=RDiBhc9GNfTLI)
+  * [15 Videos](https://m.youtube.com/playlist?list=PLPElhQ0quWcYaDFIpk7QWeC5l-vnHVRAk)
   
 - baut Kinderwagen : unterhält mit Kinderwagen Fraktion 
   * **oder : wenn die Firma informiert**
