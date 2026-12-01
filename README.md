@@ -448,7 +448,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 ### .Köln
 
 <table><tr width="100%"><td>
-   <img alt="Köln" src="000.images/IMG_6780.jpeg" />
+   <img alt="Köln" src="000.images/IMG_6862.jpeg" />
 </td></tr></table>
 
 ### .München 
@@ -461,13 +461,14 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 <table><tr width="100%"><td>
    <img alt="Stuttgart" src="000.images/IMG_6859.jpeg" />
 </td></tr></table>
-- but Kinderwagen : unterhält mit Kinderwagen Fraktion 
-* oder : wenn die Firma informiert
-  * „*wer Kinderwagen sieht will schwanger werden*“, und Daimler hatte Sekretärin zu bedauern
-- _Bhagwan Disco_
-- _FDP Parteitag_
-- _Mormonentreffen_
-- _Zeugen Jehovas_
+
+- baut Kinderwagen : unterhält mit Kinderwagen Fraktion 
+  * **oder : wenn die Firma informiert**
+    * „*wer Kinderwagen sieht will schwanger werden*“, und Daimler hatte Sekretärin zu bedauern
+ - _Bhagwan Disco_
+ - _FDP Parteitag_
+ - _Mormonentreffen_
+ - _Zeugen Jehovas_
 
 * EnBW
 * * Neuen intelligenten Stromzähler, mit Addierungsschwächen.
