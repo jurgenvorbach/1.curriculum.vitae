@@ -568,6 +568,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 * **Karstadt**
   * Citizen Navihawk  lag nach Batteriewechsel 2+ Jahre im Regal, zum neuen Batterie wechsel meinte das Haus : _“Uhrwerk defekt“_ 🤔😂🙃
+  * Uhr aus Vitrine/Auslage, wies Kratzer an Rückseite auf 🤥🫣
 
 * **EnBW**
 * * Neuen intelligenten Stromzähler, mit Addierungsschwächen.
@@ -582,8 +583,12 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
     * -> Eltern erhalten Anruf _“.. ob Sohn Videorecorder besitzt?“_
 
 * **Minol/Brunata**
- * steigende Verdunstung am Heizkörper, trotz Inaktivität, von Jahr zu Jahr
-   * Firma antwortet mit Fachartikel: _“.. Sonneneinstrahlung..“_
+  * steigende Verdunstung am Heizkörper, trotz Inaktivität, von Jahr zu Jahr
+    * Firma antwortet mit Fachartikel: _“.. Sonneneinstrahlung..“_
+
+* **Saturn**
+  * gebrauchtes 2.1 Lautsprecher System zu verkaufen versucht 
+
 
 ### not a Single-Day Electrical Engineering , Marriage-Days w/ software 
 
