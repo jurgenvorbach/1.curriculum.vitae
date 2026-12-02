@@ -432,6 +432,9 @@ no mo connection Camera/lense ILCE to cellphone after .. period
 ### .sumup
 weigert sich Geld zurück zu buchen 
 
+### .vgv versicherung
+Verunfallt im Ausland. Mithaftungsanteil 30% da auf Sperrfläche und nicht komplett auf Straße.[^10]
+
 ### .yahoo
 
 * multiple tries in Italy france w/ new SIM cards to create an email account: “*too many tries*”,.. sms never arrived,.. ,.. et.al
@@ -578,6 +581,23 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
  <img alt="2" src="000.images/li/IMG_6920.jpeg" /> </td><td>
  <img alt="3" src="000.images/li/IMG_6921.jpeg" />
 </td></tr></table>
+
+**VGH VERSICHERUNG** (table VGB) Mithaftungsanteil 30%
+[^10]: (table VGV)
+<table><tr width="100%">
+  <td>
+   <img alt="" src="000.images/it/IMG_6982.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/it/IMG_6983.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/it/IMG_6984.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/it/IMG_6985.jpeg" />
+  </td> <td>
+   <img alt="Monaco" src="000.images/it/IMG_6986.jpeg" />
+  </td> </tr>
+ 
+</table>  
 
 **youtube**
 <table>
