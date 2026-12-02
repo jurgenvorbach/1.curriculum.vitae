@@ -430,8 +430,9 @@ beendet NFC Funktion auf EV Karte, blockt Wochen später Karte komplett. Überwe
 * kein Support per Mail
 * keine Antworten auf Fragen zu neuer EC Karte
 * komplett keine Antworten mehr
+
 ### .sony
-no mo connection Camera/lense ILCE to cellphone after .. period
+no mo connection Camera/lens ILCE to cellphone after .. period
 
 ### .storm32
 * worked few days normal, after that no mo (no changes, just in my apartment)
@@ -443,7 +444,9 @@ weigert sich Geld zurück zu buchen
 Verunfallt im Ausland. Mithaftungsanteil 30% da auf Sperrfläche und nicht komplett auf Straße.[^10]
 
 ### .vpv versicherung 
-_“.. zum Schutz unserer Mitglieder sehen wir von einer Wiederaufnahme des Versicherunsverhältnisses ab“_🤔
+* als Vertreter kam ein Ex-Kollege meines Vaters in elterliche Whg
+  
+ *“.. zum Schutz unserer Mitglieder sehen wir von einer Wiederaufnahme des Versicherunsverhältnisses ab“* 🤔
 
 ### .yahoo
 
@@ -505,7 +508,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
    <img alt="Frankfurt" src="000.images/IMG_6856.jpeg" />
 </td></tr></table>
 
-* Snap
+* SNAP!
   * [Rhytm is a dancer](https://m.youtube.com/watch?v=JYIaWeVL1JM)
     [/Extended](https://m.youtube.com/watch?v=J4XP7fJ83yA)
 
@@ -598,9 +601,11 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 ## .IT/ALIA
 
+[^10] #1-4
 
 ## .MC
 
+[^10] #.5
 
 <hr/>
 ..
