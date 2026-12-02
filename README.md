@@ -605,8 +605,11 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 ## .MC
 
-[^10] #.5
+[^10] #.5 .. ( wie auch USA, Mietwagen, Grand Canyon ~2010)
 
+    * USA .. Lauffläche .. durfte geflickt werden
+    * MC .. Flanke .. Neue Reifen 
+    
 <hr/>
 ..
 
