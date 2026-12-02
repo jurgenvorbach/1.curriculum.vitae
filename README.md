@@ -179,10 +179,14 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
   * alle Wohnungseigentümer die sich im Beirat engagiert hatten um Kosten/Ausgaben zu begrenzen sind kurz darauf an Krebs/Cancer verstorben
   * der letzte Hausverwalter an einem Herzinfarkt
   * inzw hat eine Bosch nahe Bank dies übernommen
+  * Eigentümmer die bereits Fenster auf eigene Kosten ausgetauscht hatten wurden _“enteignet“_
+
   * Sanierung :
     * Fassadenverkleidung fällt von der Wand
     * Sprengkörper findet Eingang zu Postfach
 
+  * Sanierung, nächste
+    * Blickdichte Garagenboxen, Spalt zw Pfosten in Tor muss verschwinden 
 
   * Zuviel Ärger mit Scien/tology , nicht nur im Briefkasten
     * Träume in Farbe (nur in meiner Whg), „*mitten drin statt nur dabei*“
@@ -202,13 +206,16 @@ Between 2002 and 2005, I was responsible for the area of sensor acquisition, spe
   
 
 - Garage, Schäden zw ein- und ausparken an ital. Fahrzeugen
-   * Batterien
-   * Sicherungen
-   * Schrauben
+   * Batterien, teilweise jedes Jahr neue Autobatterie (4Jahre)
+     * Lithium Batterie nach 6 Monaten komplett entladen 
+   * Kfz-Sicherungen
+   * Schrauben, locker/lose von unbewegten Teilen
    * Scheibenwischer 
    * Verschluss Handschuhfach
-   * „Schüsse“ auf Windschutzscheibe ( im Fahren)
-   * Verdeckverstrebung Schraube bricht
+   * Teleskopfedwrung Hecktüre
+   * „Schüsse“ auf Windschutzscheibe
+     * 2x Autobahn ( 1xerfolgreich) 1x Glemseck, 1x Australien
+   * Verdeckverstrebung, Schraube abgeschert 
 
 - Werkstatt, Schäden nach Abholung
   * Steckverbinder locker, Fhz bleibt unterwegs stehen
@@ -364,23 +371,23 @@ for better life : let others „don’t be evil“
 * Android & googlePlay-free , MTK—Chip
 * [Alternative.to](https://alternativeto.net/software/android/?license=free)
   * Nura
-  * * Nura (formerly postmarketOS) extends the free and open source operating system Alpine Linux to run on smartphones and other mobile devices. Alpine is a security-oriented, light-weight Linux distribution based on musl libc and BusyBox.
+    * Nura (formerly postmarketOS) extends the free and open source operating system Alpine Linux to run on smartphones and other mobile devices. Alpine is a security-oriented, light-weight Linux distribution based on musl libc and BusyBox.
   * CalyxOS
-  * * Everyone needs a phone. Not everyone wants governments and corporations tracking their every move and spying on their communications. CalyxOS lets you have your cake and eat it too, with "Privacy by Design".
+    * Everyone needs a phone. Not everyone wants governments and corporations tracking their every move and spying on their communications. CalyxOS lets you have your cake and eat it too, with "Privacy by Design".
   * LineageOS 
-  * * Free and open-source Android-based operating system for smartphones and tablets, designed to enable deep customization, enhanced privacy controls, regular security updates, and broad device compatibility without default proprietary Google services.
+    * Free and open-source Android-based operating system for smartphones and tablets, designed to enable deep customization, enhanced privacy controls, regular security updates, and broad device compatibility without default proprietary Google services.
   * /e/OS/
-  * * /e/ is a fork of LineageOS that aims to be completely free of everything Google. Not only that, but there are a number of goals the developer has in mind for /e/ that more people feel are vital to a mobile operating system.
+    * /e/ is a fork of LineageOS that aims to be completely free of everything Google. Not only that, but there are a number of goals the developer has in mind for /e/ that more people feel are vital to a mobile operating system.
   * GrapheneOS
-  * * GrapheneOS is a privacy and security focused mobile OS with Android app compatibility developed as a non-profit open source project. It's focused on the research and development of privacy and security technology including substantial improvements to sandboxing, exploit...
+    * GrapheneOS is a privacy and security focused mobile OS with Android app compatibility developed as a non-profit open source project. It's focused on the research and development of privacy and security technology including substantial improvements to sandboxing, exploit...
   *  Ubuntu Touch 
-  * *  is the Ubuntu operating system for mobile phones originally created by Canonical and now developed by the UBports Community.
+    *  is the Ubuntu operating system for mobile phones originally created by Canonical and now developed by the UBports Community.
   * Plasma Mobile
-  * *  turns your phone into a fully open hacking device, just like a PC. You can join us to start building new mobile experiences now.
+    *  turns your phone into a fully open hacking device, just like a PC. You can join us to start building new mobile experiences now.
   * Replicant
-  * *  is a fully free Android distribution running on several devices, a free software mobile operating system putting the emphasis on freedom and privacy/security. It is based on LineageOS and replaces or avoids every proprietary component of the system, such as user-space...
+    *  is a fully free Android distribution running on several devices, a free software mobile operating system putting the emphasis on freedom and privacy/security. It is based on LineageOS and replaces or avoids every proprietary component of the system, such as user-space...
   *  Mobian
-  *  * is a project to port the Debian Linux distribution running the mainline Linux kernel to smartphones and tablets.
+    * is a project to port the Debian Linux distribution running the mainline Linux kernel to smartphones and tablets.
 
 * eBay + PayPal Käuferschutz
 * Gmail.com / https://mail.google.com
@@ -392,7 +399,7 @@ no mo connection to table and cellphone via wifi
 
 Weigert sich Geld zurück zu buchen 
 
-### .Instagram 
+### .instagram 
 
 * required selfie upload for new account, fantasy email and name !❗️
 * 7,99€ per month to watch their ads!
@@ -415,10 +422,10 @@ Server KONFIGURATIONSFEHLER
     * [ ] N° de téléphone
   + ps:   _**Jamais Donné Numéro**_
 
-### .MuchBetter Litauen 
+### .muchBetter Litauen 
 Wegen Geldwäsche außer Verkehr, am Tag nachdem ich ca 100€ aufgeladen hatte. nach 3 Jahren noch kein Geld zurück 
 
-### . Santander Bank
+### . santander bank
 beendet NFC Funktion auf EV Karte, blockt Wochen später Karte komplett. Überweisungen per Handy auf andere CC möglich, bis Handy gestohlen wird. 
 * kein Support per Mail
 * keine Antworten auf Fragen zu neuer EC Karte
@@ -434,6 +441,9 @@ weigert sich Geld zurück zu buchen
 
 ### .vgv versicherung
 Verunfallt im Ausland. Mithaftungsanteil 30% da auf Sperrfläche und nicht komplett auf Straße.[^10]
+
+### .vpv versicherung 
+_“.. zum Schutz unserer Mitglieder sehen wir von einer Wiederaufnahme des Versicherunsverhältnisses ab“_🤔
 
 ### .yahoo
 
