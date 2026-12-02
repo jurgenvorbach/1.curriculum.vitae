@@ -473,6 +473,9 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
    <img alt="Berlin" src="000.images/IMG_6860.jpeg" />
 </td></tr></table>
 
+- Da Hool
+  * [love parade](https://m.youtube.com/watch?v=KO4y3nkJXDA) [/Remix](https://m.youtube.com/watch?v=U70SgSqbU6M)
+
 ### .Bremen
 <table><tr width="100%"><td>
    <img alt="Bremen" src="000.images/IMG_6855.jpeg" />
@@ -483,6 +486,8 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
    <img alt="Dresden" src="000.images/IMG_6857.jpeg" />
 </td></tr></table>
 
+- Die Prinzen
+  * [Alles](https://m.youtube.com/watch?v=yMR45cZbvDw)
 
 ### .Frankfurt
 
@@ -491,7 +496,8 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 </td></tr></table>
 
 * Snap
-  * .. rhythm is
+  * [Rhytm is a dancer](https://m.youtube.com/watch?v=JYIaWeVL1JM)
+    [/Extended](https://m.youtube.com/watch?v=J4XP7fJ83yA)
 
 ### .Hamburg 
 
@@ -509,7 +515,8 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 </td></tr></table>
 
 - Brings
-   * super jeile zick
+   * [superjeile zick](https://m.youtube.com/watch?v=OP2QTdh0J6s)
+     [/su lang ..](https://m.youtube.com/watch?v=UodXjyklGoc)
 
 ### .München 
  - ein … der Gemütlichkeit
