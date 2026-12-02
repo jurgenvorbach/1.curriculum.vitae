@@ -422,7 +422,7 @@ Server KONFIGURATIONSFEHLER
     * [ ] N° de téléphone
   + ps:   _**Jamais Donné Numéro**_
 
-### .muchBetter Litauen 
+### .muchBetter /Litauen 
 Wegen Geldwäsche außer Verkehr, am Tag nachdem ich ca 100€ aufgeladen hatte. nach 3 Jahren noch kein Geld zurück 
 
 ### . santander bank
@@ -440,7 +440,7 @@ no mo connection Camera/lens ILCE to cellphone after .. period
 ### .sumup
 weigert sich Geld zurück zu buchen 
 
-### .vgv versicherung
+### .vgh versicherung
 Verunfallt im Ausland. Mithaftungsanteil 30% da auf Sperrfläche und nicht komplett auf Straße.[^10]
 
 ### .vpv versicherung 
@@ -571,7 +571,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
   * Uhr aus Vitrine/Auslage, wies Kratzer an Rückseite auf 🤥🫣
 
 * **EnBW**
-* * Neuen intelligenten Stromzähler, mit Addierungsschwächen.
+  * Neuen intelligenten Stromzähler, mit Addierungsschwächen.
   * 50% Plus an kWh/Jahr (trotz  zuvor <= 1400kWh/Jahr)
   * ( nur 3 von 100 Appartements bekamen den alten Zähler ersetzt! Winner! )
 
