@@ -601,11 +601,11 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 ## .IT/ALIA
 
-[^10] #1-4
+[^10] #1-4 Lago di Garda , #5 autostrada Roma- Garda
 
 ## .MC
 
-[^10] #.5 .. ( wie auch USA, Mietwagen, Grand Canyon ~2010)
+[^10] #.6 .. ( wie auch USA, Mietwagen, Grand Canyon ~2010)
 
     * USA .. Lauffläche .. durfte geflickt werden
     * MC .. Flanke .. Neue Reifen 
@@ -634,6 +634,8 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
    <img alt="" src="000.images/it/IMG_6984.jpeg" />
   </td> <td>
    <img alt="" src="000.images/it/IMG_6985.jpeg" />
+  </td> <td>
+   <img alt="" src="000.images/it/IMG_7085.jpeg" />
   </td> <td>
    <img alt="Monaco" src="000.images/it/IMG_6986.jpeg" />
   </td> </tr>
