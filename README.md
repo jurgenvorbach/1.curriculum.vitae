@@ -528,6 +528,11 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
    * [superjeile zick](https://m.youtube.com/watch?v=OP2QTdh0J6s)
      [/su lang ..](https://m.youtube.com/watch?v=UodXjyklGoc)
 
+### .Lübeck
+<table><tr width="100%"><td>
+   <img alt="Lübeck" src="000.images/IMG_6993.jpeg" />
+</td></tr></table>
+
 ### .München 
  - ein … der Gemütlichkeit
 <table><tr width="100%"><td>
