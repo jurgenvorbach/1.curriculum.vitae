@@ -380,7 +380,7 @@ for better life : let others „don’t be evil“
     * /e/ is a fork of LineageOS that aims to be completely free of everything Google. Not only that, but there are a number of goals the developer has in mind for /e/ that more people feel are vital to a mobile operating system.
   * GrapheneOS
     * GrapheneOS is a privacy and security focused mobile OS with Android app compatibility developed as a non-profit open source project. It's focused on the research and development of privacy and security technology including substantial improvements to sandboxing, exploit...
-  *  Ubuntu Touch 
+  * Ubuntu Touch
     *  is the Ubuntu operating system for mobile phones originally created by Canonical and now developed by the UBports Community.
   * Plasma Mobile
     *  turns your phone into a fully open hacking device, just like a PC. You can join us to start building new mobile experiences now.
@@ -607,13 +607,17 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 - Bernhard, Wolfgang 
    * O‘Pferde sein Leben für Transport auf dt Autobahnen und VolkesWegen
-   * Wolfgang Bernhard (born 3 September 1960) is a German business executive known as a former member of the Board of Management of Daimler AG.[1][2] He served as the former president and COO of Chrysler from 2000 to 2004.
-- Herrhausen, Alfred
+   * Wolfgang Bernhard (born 3 September 1960) is a German business executive known as a former member of the Board of Management of Daimler AG.He served as the former president and COO of Chrysler from 2000 to 2004.
+- Hoffman (WSG), Köhler Gundolf
+  * used the Oktoberfest to promote South-West Swabian ‘Gipfeltreffen‘
+  *  The Oktoberfest bombing (German: Oktoberfest-Attentat) was a far-right terrorist attack.On 26 September 1980, 13 people were killed (including the perpetrator) and more than 200 injured by the explosion of an improvised explosive device (IED) at the main entrance of the Oktoberfest festival in Munich, West Germany. The bombing was attributed to the right-wing extremist and geology student Gundolf Köhler, who was instantly killed in the attack as the bomb exploded prematurely.
+
+-  Herrhausen, Alfred
    * gab sein Leben für die Beendigung der Polizeieinsätze an dt. Universitäten
-   * Alfred Herrhausen (30 January 1930 – 30 November 1989) was a German banker and the Chairman of Deutsche Bank who was born in Essen and assassinated in Bad Homburg vor der Höhe in 1989.[1] He was a member of the Steering Committee of the Bilderberg Group[2] and from 1971 onwards a member of Deutsche Bank's management board. An advisor to Helmut Kohl (chancellor since 1982) and a proponent of a unified European economy, he was also an influential figure in shaping the policies towards developing countries.
+   * Alfred Herrhausen (30 January 1930 – 30 November 1989) was a German banker and the Chairman of Deutsche Bank who was born in Essen and assassinated in Bad Homburg vor der Höhe in 1989. He was a member of the Steering Committee of the Bilderberg Group and from 1971 onwards a member of Deutsche Bank's management board. An advisor to Helmut Kohl (chancellor since 1982) and a proponent of a unified European economy, he was also an influential figure in shaping the policies towards developing countries.
 - Reitzle, Wolfgang 
    * vom Automobil Produzenten mit Benzin und Diesel Einspritzung zum Volksvergaser
-   * Wolfgang Hans Reitzle (* 7. März 1949 in Neu-Ulm) ist ein deutscher Wirtschaftsmanager. Von 2003 bis 2014 war er Vorstandsvorsitzender der Linde AG und von 2016 bis 2022 war er Chairman der Linde plc (bis zur Fusion mit Praxair im Jahr 2018 Aufsichtsratsvorsitzender der Linde AG).[1][2] Unter anderem war er zudem von 2014 bis 2016 Verwaltungsratspräsident von LafargeHolcim und von Oktober 2009 bis April 2026 Aufsichtsratsvorsitzender der Continental AG.
+   * Wolfgang Hans Reitzle (* 7. März 1949 in Neu-Ulm) ist ein deutscher Wirtschaftsmanager. Von 2003 bis 2014 war er Vorstandsvorsitzender der Linde AG und von 2016 bis 2022 war er Chairman der Linde plc (bis zur Fusion mit Praxair im Jahr 2018 Aufsichtsratsvorsitzender der Linde AG). Unter anderem war er zudem von 2014 bis 2016 Verwaltungsratspräsident von LafargeHolcim und von Oktober 2009 bis April 2026 Aufsichtsratsvorsitzender der Continental AG.
 - Schleyer, Hanns-Martin
    * gab sein Leben für bessere Arbeitsbedingungen und Freizeit
    * 1 May 1915 – 18 October 1977) was a German business executive, employer and industry representative, SS officer, and lobbyist. He served as president of two powerful commercial organizations: the Confederation of German Employers' Associations (German: Bundesvereinigung der Deutschen Arbeitgeberverbände, BDA) and the Federation of German Industries (Bundesverband der Deutschen Industrie, BDI).
