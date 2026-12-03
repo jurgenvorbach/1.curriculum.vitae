@@ -593,13 +593,36 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 ### not a Single-Day Electrical Engineering , Marriage-Days w/ software 
 
 
-## DEUTSCH DEMOKRATISCH STUTTGART [^2]
 
 - ===  http://geboren-in-schwaben.de/stuttgart  ===
-- == http://leben-ohne-deutsche-staatsbürgerschaft.de = 
+- == http://leben-ohne-deutsche-staatsbürgerschaft.de ==
 - .
 
+
+## DEUTSCH DEMOKRATISCH STUTTGART [^2]
+
+
+
+### dt. Mehrtürer, Vito et Vita
+
+- Bernhard, C
+   * O‘Pferde sein Leben für Transport auf dt Autobahnen und VolkesWegen
+- Herrhausen, Alfred
+   * gab sein Leben für die Beendigung der Polizeieinsätze an dt. Universitäten
+- Reitzle, x
+   * vom Automobil Produzenten mit Benzin und Diesel Einspritzung zum Volksvergaser 
+- Schleyer, Hanns-Martin
+   * gab sein Leben für bessere Arbeitsbedingungen und Freizeit 
+
 <hr/>
+.adwords
+
+a) b) c) d) e) f) g) h) i) j) k) 
+l) m) n) o) p) q) r) s) t) u) v)
+w) x) y) z)
+
+<hr/>
+
 
 ## .FR
 
