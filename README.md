@@ -625,6 +625,9 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 - Schleyer, Hanns-Martin
    * gab sein Leben für bessere Arbeitsbedingungen und Freizeit
    * 1 May 1915 – 18 October 1977) was a German business executive, employer and industry representative, SS officer, and lobbyist. He served as president of two powerful commercial organizations: the Confederation of German Employers' Associations (German: Bundesvereinigung der Deutschen Arbeitgeberverbände, BDA) and the Federation of German Industries (Bundesverband der Deutschen Industrie, BDI).
+- Schumann, Jürgen
+  * Pilot, down to ground 
+  * Die Entführung der „Landshut“ war die Geiselnahme an Bord eines Lufthansa-Passagierflugzeugs vom Typ Boeing 737-200 in der Zeit des sogenannten „Deutschen Herbstes“. Sie begann am 13. Oktober 1977 und dauerte fünf Tage.
 - **und das ewige Licht leuchte ihnen**
 
 <hr/>
