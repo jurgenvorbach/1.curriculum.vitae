@@ -3,11 +3,12 @@
 <table><tr width="100%"><td>
    <img alt="gandalf" src="000.images/IMG_6966.jpeg" />
 </td></tr></table>
+
 ### preface 
   * .. wie das leben einem spielt, Faust/Goethe , Schillers Glocke
   * .. Der Hauptmann von Köpenick 
 
-(_locked-out_) LinkedIn: Vorbach DEUTSCHLAND AG
+(_locked-out_) **LinkedIn**: Vorbach DEUTSCHLAND AG // **LinkedIn**: Jurgen Vorbach
 
 <table border=“0“>
  <tr width=“100%”>
