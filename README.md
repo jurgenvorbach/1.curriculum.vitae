@@ -605,21 +605,42 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 ### dt. Mehrtürer, Vito et Vita
 
-- Bernhard, C
+- Bernhard, Wolfgang 
    * O‘Pferde sein Leben für Transport auf dt Autobahnen und VolkesWegen
+   * Wolfgang Bernhard (born 3 September 1960) is a German business executive known as a former member of the Board of Management of Daimler AG.[1][2] He served as the former president and COO of Chrysler from 2000 to 2004.
 - Herrhausen, Alfred
    * gab sein Leben für die Beendigung der Polizeieinsätze an dt. Universitäten
-- Reitzle, x
-   * vom Automobil Produzenten mit Benzin und Diesel Einspritzung zum Volksvergaser 
+   * Alfred Herrhausen (30 January 1930 – 30 November 1989) was a German banker and the Chairman of Deutsche Bank who was born in Essen and assassinated in Bad Homburg vor der Höhe in 1989.[1] He was a member of the Steering Committee of the Bilderberg Group[2] and from 1971 onwards a member of Deutsche Bank's management board. An advisor to Helmut Kohl (chancellor since 1982) and a proponent of a unified European economy, he was also an influential figure in shaping the policies towards developing countries.
+- Reitzle, Wolfgang 
+   * vom Automobil Produzenten mit Benzin und Diesel Einspritzung zum Volksvergaser
+   * Wolfgang Hans Reitzle (* 7. März 1949 in Neu-Ulm) ist ein deutscher Wirtschaftsmanager. Von 2003 bis 2014 war er Vorstandsvorsitzender der Linde AG und von 2016 bis 2022 war er Chairman der Linde plc (bis zur Fusion mit Praxair im Jahr 2018 Aufsichtsratsvorsitzender der Linde AG).[1][2] Unter anderem war er zudem von 2014 bis 2016 Verwaltungsratspräsident von LafargeHolcim und von Oktober 2009 bis April 2026 Aufsichtsratsvorsitzender der Continental AG.
 - Schleyer, Hanns-Martin
-   * gab sein Leben für bessere Arbeitsbedingungen und Freizeit 
+   * gab sein Leben für bessere Arbeitsbedingungen und Freizeit
+   * 1 May 1915 – 18 October 1977) was a German business executive, employer and industry representative, SS officer, and lobbyist. He served as president of two powerful commercial organizations: the Confederation of German Employers' Associations (German: Bundesvereinigung der Deutschen Arbeitgeberverbände, BDA) and the Federation of German Industries (Bundesverband der Deutschen Industrie, BDI).
+- **und das ewige Licht leuchte ihnen**
 
 <hr/>
 .adwords
 
-a) b) c) d) e) f) g) h) i) j) k) 
-l) m) n) o) p) q) r) s) t) u) v)
-w) x) y) z)
+a) Alfa Romeo /Arduino 
+b) c) d) 
+e) ESP32
+f) Ferrari /Ferretti /Fiat
+g) h) i) j) k) 
+l) Lapierre Bic. /Linux /Look Bic.
+m) macOS /Mozzarella /Minitrix
+n) o) 
+p) Pinarello /Pistachio 
+q) 
+r) RaspberryPi /raspberryOS /RP /Riva 
+s) San Daniele /STM32
+t) 
+u) Ubuntu 
+v)
+w) Wiki
+x)  
+y) yello 
+z)
 
 <hr/>
 
