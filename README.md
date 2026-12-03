@@ -1,5 +1,8 @@
 # 1.curriculum.vitae
 ## .
+<table><tr width="100%"><td>
+   <img alt="gandalf" src="000.images/IMG_6966.jpeg" />
+</td></tr></table>
 ### preface 
   * .. wie das leben einem spielt, Faust/Goethe , Schillers Glocke
   * .. Der Hauptmann von Köpenick 
