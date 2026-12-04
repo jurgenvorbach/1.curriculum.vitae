@@ -1,7 +1,7 @@
 # 1.curriculum.vitae
 ## .
 <table><tr width="100%" height=“100”><td>
-   <img alt="gandalf" src="000.images/IMG_7015.jpeg" width=“100”/> </td><td>
+   <img alt="gandalf" src="000.images/IMG_7433.jpeg" width=“100”/> </td><td>
    <img alt="gandalf" src="000.images/IMG_6966.jpeg" />
 </td></tr></table>
 
