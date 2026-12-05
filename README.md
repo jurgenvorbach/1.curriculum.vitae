@@ -37,7 +37,9 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
    * nach Anmeldung am Prüfungsamt wurde zugesagte Arbeit anderweitig vergeben, kein Wechsel möglich 
    
  .asel
- 
+
+ * * zur Begrüßung:
+   *  _„.. Vorgänger hat sich im Büro dem Alkohol hingegeben, mir sollte dasselbe blühen“_
   - 1996 ASEL ASD
   - 2001 ASEL OND
   - 2005 ASEL THALES RSS
