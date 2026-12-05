@@ -573,7 +573,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 * **Karstadt**
   * Citizen Navihawk  lag nach Batteriewechsel 2+ Jahre im Regal, zum neuen Batterie wechsel meinte das Haus : _“Uhrwerk defekt“_ 🤔😂🙃
-  * Uhr aus Vitrine/Auslage, wies Kratzer an Rückseite auf 🤥🫣
+  * weitere Uhr aus Vitrine/Auslage, wies Kratzer an Rückseite auf 🤥🫣
 
 * **EnBW**
   * Neuen intelligenten Stromzähler, mit Addierungsschwächen.
@@ -592,7 +592,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
     * Firma antwortet mit Fachartikel: _“.. Sonneneinstrahlung..“_
 
 * **Saturn**
-  * gebrauchtes 2.1 Lautsprecher System zu verkaufen versucht 
+  * ausgestellt, gebrauchtes 2.1 Lautsprecher System zu verkaufen versucht 
 
 
 ### not a Single-Day Electrical Engineering , Marriage-Days w/ software 
@@ -634,7 +634,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
    * gab sein Leben für bessere Arbeitsbedingungen und Freizeit
    * 1 May 1915 – 18 October 1977) was a German business executive, employer and industry representative, SS officer, and lobbyist. He served as president of two powerful commercial organizations: the Confederation of German Employers' Associations (German: Bundesvereinigung der Deutschen Arbeitgeberverbände, BDA) and the Federation of German Industries (Bundesverband der Deutschen Industrie, BDI).
 - Schumann, Jürgen
-  * Pilot, down to ground 
+  * Pilot, down to Earth
   * Die Entführung der „Landshut“ war die Geiselnahme an Bord eines Lufthansa-Passagierflugzeugs vom Typ Boeing 737-200 in der Zeit des sogenannten „Deutschen Herbstes“. Sie begann am 13. Oktober 1977 und dauerte fünf Tage.
 - Schmitdt, Helmut
   * … bedurfte der FDP ..
@@ -644,18 +644,20 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 <hr/>
 .adwords
 
-a) Alfa Romeo /Arduino 
-b) c) d) 
+a) Alfa Romeo /Arduino  /Aston.Martin 
+b) Barchetta 
+c) d) 
 e) ESP32
 f) Ferrari /Ferretti /Fiat
 g) h) i) j) k) 
 l) Lapierre Bic. /Linux /Look Bic.
 m) macOS /Mozzarella /Minitrix
-n) o) 
+n) Nespresso 
+o) 
 p) Pinarello /Pistachio 
 q) 
 r) RaspberryPi /raspberryOS /RP /Riva 
-s) San Daniele /STM32
+s) San Daniele /Starbucks /STM32
 t) 
 u) Ubuntu 
 v)
