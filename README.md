@@ -613,12 +613,12 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 - Barschel, Uwe
   * .. .
   *   (13 May 1944 – 11 October 1987) was a German politician of the Christian Democratic Union (CDU) who served as Minister-President of Schleswig-Holstein from 1982 to 1987.
--   Brandt, Willi
+- Brandt, Willi
   * es bedurfte eines Votums ihn zu Fall zu bringen
   * #metoo
--  Bernhard, Wolfgang 
-   * O‘Pferde sein Leben für Transport auf dt Autobahnen und VolkesWegen
-   * Wolfgang Bernhard (born 3 September 1960) is a German business executive known as a former member of the Board of Management of Daimler AG.He served as the former president and COO of Chrysler from 2000 to 2004.
+- Bernhard, Wolfgang 
+  * O‘Pferde sein Leben für Transport auf dt Autobahnen und VolkesWegen
+  * Wolfgang Bernhard (born 3 September 1960) is a German business executive known as a former member of the Board of Management of Daimler AG.He served as the former president and COO of Chrysler from 2000 to 2004.
 -  Herrhausen, Alfred
    * gab sein Leben für die Beendigung der Polizeieinsätze an dt. Universitäten
    * Alfred Herrhausen (30 January 1930 – 30 November 1989) was a German banker and the Chairman of Deutsche Bank who was born in Essen and assassinated in Bad Homburg vor der Höhe in 1989. He was a member of the Steering Committee of the Bilderberg Group and from 1971 onwards a member of Deutsche Bank's management board. An advisor to Helmut Kohl (chancellor since 1982) and a proponent of a unified European economy, he was also an influential figure in shaping the policies towards developing countries.
