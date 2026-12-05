@@ -610,8 +610,11 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 ### dt. Mehrtürer, Vito et Vita
 
-- Brandt, Willi
-  * es bedurfte eines Votims ihn zu Fall zu bringen
+- Barschel, Uwe
+  * .. .
+  *   (13 May 1944 – 11 October 1987) was a German politician of the Christian Democratic Union (CDU) who served as Minister-President of Schleswig-Holstein from 1982 to 1987.
+-   Brandt, Willi
+  * es bedurfte eines Votums ihn zu Fall zu bringen
   * #metoo
 -  Bernhard, Wolfgang 
    * O‘Pferde sein Leben für Transport auf dt Autobahnen und VolkesWegen
