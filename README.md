@@ -611,11 +611,11 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 ### dt. Mehrtürer, Vito et Vita
 
 - Barschel, Uwe
-  * .. .
+  * es bedurfte eines Fotografen ..
   *   (13 May 1944 – 11 October 1987) was a German politician of the Christian Democratic Union (CDU) who served as Minister-President of Schleswig-Holstein from 1982 to 1987.
 - Brandt, Willi
   * es bedurfte eines Votums ihn zu Fall zu bringen
-  * #metoo
+  * #metoo , Kießling.Günter , Weinstein.Harvey 
 - Bernhard, Wolfgang 
   * O‘Pferde sein Leben für Transport auf dt Autobahnen und VolkesWegen
   * Wolfgang Bernhard (born 3 September 1960) is a German business executive known as a former member of the Board of Management of Daimler AG.He served as the former president and COO of Chrysler from 2000 to 2004.
@@ -636,6 +636,9 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 - Schumann, Jürgen
   * Pilot, down to ground 
   * Die Entführung der „Landshut“ war die Geiselnahme an Bord eines Lufthansa-Passagierflugzeugs vom Typ Boeing 737-200 in der Zeit des sogenannten „Deutschen Herbstes“. Sie begann am 13. Oktober 1977 und dauerte fünf Tage.
+- Schmitdt, Helmut
+  * … bedurfte der FDP ..
+  * Helmut Heinrich Waldemar Schmidt (German: [ˈhɛlmuːt ˈʃmɪt] ⓘ; 23 December 1918 – 10 November 2015) was a German politician and member of the Social Democratic Party of Germany (SPD), who served as Chancellor of West Germany from 1974 to 1982. He was the longest lived chancellor in German history and had the longest post-chancellorship, at over 33 years. He was also the only chancellor to serve in the Wehrmacht during World War II.
 - **und das ewige Licht leuchte ihnen**
 
 <hr/>
