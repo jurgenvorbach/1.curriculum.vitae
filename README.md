@@ -646,6 +646,19 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
   * Helmut Heinrich Waldemar Schmidt (German: [ˈhɛlmuːt ˈʃmɪt] ⓘ; 23 December 1918 – 10 November 2015) was a German politician and member of the Social Democratic Party of Germany (SPD), who served as Chancellor of West Germany from 1974 to 1982. He was the longest lived chancellor in German history and had the longest post-chancellorship, at over 33 years. He was also the only chancellor to serve in the Wehrmacht during World War II.
 - **und das ewige Licht leuchte ihnen**
 
+### Testate , Glaubensbekenntnisse
+
+* Du sollst nicht .. vs „wir“
+  * töten
+  * stehlen
+  * begehren
+  * falsch Testat abgeben , Dr Schavan et.al
+
+* Lohengrin , Parsifal , Siegfried ..
+  * ..
+
+
+
 <hr/>
 .adwords
 
