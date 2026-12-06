@@ -617,7 +617,7 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
   *   (13 May 1944 – 11 October 1987) was a German politician of the Christian Democratic Union (CDU) who served as Minister-President of Schleswig-Holstein from 1982 to 1987.
 - Brandt, Willi
   * es bedurfte eines Votums ihn zu Fall zu bringen
-  * #metoo , Kießling.Günter , Weinstein.Harvey 
+  * #metoo , Kießling.Günter , Weinstein.Harvey , Scholz.Olaf
 - Bernhard, Wolfgang 
   * O‘Pferde sein Leben für Transport auf dt Autobahnen und VolkesWegen
   * Wolfgang Bernhard (born 3 September 1960) is a German business executive known as a former member of the Board of Management of Daimler AG.He served as the former president and COO of Chrysler from 2000 to 2004.
@@ -627,6 +627,9 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 - Hoffman (WSG), Köhler Gundolf
   * used the Oktoberfest to promote South-West Swabian ‘Gipfeltreffen‘
   *  The Oktoberfest bombing (German: Oktoberfest-Attentat) was a far-right terrorist attack.On 26 September 1980, 13 people were killed (including the perpetrator) and more than 200 injured by the explosion of an improvised explosive device (IED) at the main entrance of the Oktoberfest festival in Munich, West Germany. The bombing was attributed to the right-wing extremist and geology student Gundolf Köhler, who was instantly killed in the attack as the bomb exploded prematurely.
+- Kretschmann, Winfried
+  * es bedurfte des Gegners, den Undichten Vertrags-Dichtigkeit zu attestieren
+  * (German: [ˈvɪnfʁiːt ˈkʁɛtʃman]; born 17 May 1948) is a German politician who served as Minister-President of Baden-Württemberg from 2011 to 2026. A member of the Alliance '90/Greens, he was President of the Bundesrat and ex officio deputy to the President of Germany from 2012 to 2013. He is the first member of the Greens to serve in these offices. Identifying himself as a green conservative, Kretschmann has been associated with both culturally and economically liberal policies.
 - Möllemann, Jürgen W.
   * es bedurfte einer pfiffigen Idee ihn zu Fall zumbringen..
 - Reitzle, Wolfgang 
