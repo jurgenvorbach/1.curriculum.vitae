@@ -648,11 +648,13 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 ### Testate , Glaubensbekenntnisse
 
+* _„ Glaube oder sterbe „_ ..  christianisierung
+
 * Du sollst nicht .. vs „wir“
   * töten
   * stehlen
-  * begehren
   * falsch Testat abgeben , Dr Schavan et.al
+  * begehren
 
 * Lohengrin , Parsifal , Siegfried ..
   * ..
