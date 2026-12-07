@@ -691,6 +691,8 @@ z)
 
 ## .FR
 
+XX.xxxx 2026 Quai Epi
+24.June 2024 Plade de Canoubier
 
 ## .IT/ALIA
 
