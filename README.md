@@ -653,7 +653,8 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 * Du sollst nicht .. vs „wir“
   * töten
   * stehlen
-  * falsch Testat abgeben , Dr Schavan et.al
+  * falsch Zeugnis abgeben
+     * Dr Schavan, v. Guttenberg et.al
   * begehren
 
 * Lohengrin , Parsifal , Siegfried ..
@@ -666,17 +667,18 @@ Bestätige deinen Kanal und trage so zum Schutz unserer Community bei. Die Geneh
 
 a) Alfa Romeo /Arduino  /Aston.Martin 
 b) Barchetta 
-c) d) 
+c) corretto 
+d) 
 e) ESP32
 f) Ferrari /Ferretti /Fiat
 g) h) i) j) k) 
-l) Lapierre Bic. /Linux /Look Bic.
-m) macOS /Mozzarella /Minitrix
+l) Lapierre Bic. /Linux /Look Bic. /lungo
+m) macchiato /macOS /Mozzarella /Minitrix
 n) Nespresso 
 o) 
 p) Pinarello /Pistachio 
 q) 
-r) RaspberryPi /raspberryOS /RP /Riva 
+r) RaspberryPi /raspberryOS /RP /ristretto /Riva 
 s) San Daniele /Starbucks /STM32
 t) 
 u) Ubuntu 
@@ -691,16 +693,16 @@ z)
 
 ## .FR
 
-XX.xxxx 2026 Quai Epi
-24.June 2024 Plade de Canoubier
+* 06.Aug 2026 Quai Epi
+* 24.Jun 2024 Plage de Canoubier
 
 ## .IT/ALIA
 
-[^10] #1-4 Lago di Garda 
+[^10] 2021 #1-4 Lago di Garda 
 
 ## .MC
 
-[^10] #.5 .. ( wie auch USA, Mietwagen, Grand Canyon ~2010)
+[^10] 2023 #.5 .. ( wie auch USA, Mietwagen, Grand Canyon ~2010)
 
     * USA .. Lauffläche .. durfte geflickt werden
     * MC .. Flanke .. Neue Reifen 
