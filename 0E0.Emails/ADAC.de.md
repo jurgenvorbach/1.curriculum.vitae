@@ -24,8 +24,23 @@ ADAC e.V.,
 T  
 service@adac.de
 adac.de/mein-adac
-:—
-—: 
+
+</code>
+</b>
+</td> <td></td>
+</tr><tr>
+<td></td>
+<td  colspan="4" bgcolor="lightgreen">
+ <i> REQUEST:
+</i>
+</td>
+</tr>
+<!-- endrow --!>
+
+<tr width=„100%“>
+<td colspan="4" bgcolor="lightblue">
+ <b> REPLY:
+<code>
 On 22. May 2022, at 13:56, noreply@adac.de wrote:
 
 ﻿Wir bestätigen den Eingang Ihrer E-Mail.
@@ -50,6 +65,8 @@ https://www.adac.de/impressum-ev/
 </td>
 </tr>
 <!-- endrow --!>
+
+
   <tr>
   <tfoot> <td></td> <td></td> <td></td> <td></td> <td></td> </tfoot>
 </tr>
