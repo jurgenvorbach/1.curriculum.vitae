@@ -1,6 +1,14 @@
 
 # Allianz Lebensversicherung 
 
+<details>
+
+<summary>Tips for collapsed sections</summary>
+[writing on GitHub](https://docs.github.com/en/get-started/writing-on-github)
+
+</details>
+
+
 <table>
 <tr width=“100%”>                                                 
 <td colspan="4" bgcolor="lightgreen">     
