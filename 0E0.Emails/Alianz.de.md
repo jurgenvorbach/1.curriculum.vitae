@@ -3,7 +3,7 @@
 
 <table>
 <tr width=“100%”>                                                 
-<td colspan="4">     
+<td colspan="4" bgcolor="lightgreen">     
 Liebe Kundin, lieber Kunde,
 
 vielen Dank für Ihre Nachricht. Wir werden uns so schnell wie möglich um Ihr Anliegen kümmern.
@@ -19,14 +19,17 @@ Pflichtangaben unter dem Link zur Impressum-Informationsseite von Allianz Deutsc
 </tr><tr>                                                                
 <td>                                                                     
 </td>                                                                
-<td colspan="4">    
-Sehr geehrte DundH,
+<td colspan="4" bgcolor="lightblue">    
+Sehr geehrte Damen und Herren,
 
-Ich freu mich ueber Ihre Mitteilung. Sie entspricht voll und ganz den Erwartungen und gleicht anderen Schreiben aus Deutschland.
+Lebensversicherung Nr. 6/0825XX/YYY - nnnnn vvvvv
+<br/>Frankreich 16-11-2026
 
-Denn es stand geschrieben: Der Herr ward Sammler 
-
-Mit freundlichen Grüssen 
+Kann ich mir obige LV Versicherung auszahlen lassen komplett oder in Teilen?
+Ablauf 1-12-2033
+Ich versuche derzeit bei der Hannoverschen einen geringeren Betrag/Versicherung zu kündigen, auszahlen zu lassen!…
+Ablauf 01-02-2030
+Befinde mich im Ausland, arbeitslos,… mit Kfz Schaden 
 </td>    
 </tr><tr>
 <td></td><td></td><td></td><td></td><td></td>
