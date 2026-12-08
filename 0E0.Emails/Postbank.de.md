@@ -2,7 +2,9 @@
 
 
 
-
+<table>
+<tr width=“100%”>                                                 
+<td colspan="4" bgcolor="lightgreen">     
 <code>
 Sehr geehrte Kundin, sehr geehrter Kunde,
 herzlichen Dank für Ihre E-Mail an die Postbank. Gern kümmern wir uns um Ihr Anliegen. Wir bearbeiten es unter der Ticket IDxxxxxx, die wir zu Ihrer E-Mail vergeben haben.
@@ -25,3 +27,21 @@ The European Commission has established a European online dispute resolution pla
 
 Please refer to https://www.db.com/disclosures for information (including mandatory corporate particulars) on selected Deutsche Bank branches and group companies registered or incorporated in the European Union. This e-mail may contain confidential and/or privileged information. If you are not the intended recipient (or have received this e-mail in error) please notify the sender immediately and delete this e-mail. Any unauthorized copying, disclosure or distribution of the material in this e-mail is strictly forbidden.
 </code>
+</td><td>                                                                                                                     
+</td>                                                                    
+</tr><tr>                                                                
+<td>                                                                     
+</td>                                                                
+<td colspan="4" bgcolor="lightblue">    
+Sehr geehrte Damen und Herren,
+
+</td>    
+</tr><tr>
+<td></td><td></td><td></td><td></td><td></td>
+
+</tr>                                                                    
+</table>                                                                 
+
+
+
+
