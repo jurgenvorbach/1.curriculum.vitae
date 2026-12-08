@@ -3,6 +3,19 @@
 
 
 <table>
+
+
+<tr width=“100%”>
+<td width=“20%”>
+<td width=“20%”> </td>
+<td width=“20%”> </td>
+<td width=“20%”> </td>
+<td width=“20%”> </td>
+</tr>
+
+
+
+    
 <tr width=“100%”>                                                 
 <td colspan="4" bgcolor="lightgreen">     
 <code>
@@ -34,9 +47,18 @@ Please refer to https://www.db.com/disclosures for information (including mandat
 </tr><tr>
 <td> <!— first —!> </td>
 <td colspan=“4”>
+<code>
     Sehr geehrte Damen und Herren ,
   .
+    
   .
+
+  .
+
+  .
+
+  .
+</code>
 </td>
  </tr><tr>
     <td colspan="4" bgcolor="lightgreen">     
@@ -69,8 +91,15 @@ Please refer to https://www.db.com/disclosures for information (including mandat
 </td>                                                                
 <td colspan="4" bgcolor="lightblue">    
 Sehr geehrte Damen und Herren,
+ .
+    .
 
-</td>    
+    .
+
+    .
+
+    .
+</td>
 </tr><tr>
 <td></td><td></td><td></td><td></td><td></td>
 
