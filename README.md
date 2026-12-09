@@ -79,6 +79,7 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
 * 2023/.. /10 (FR) STrpz
 
 .motivation 
+- **Electrical engineering** is an engineering discipline concerned with the study, design, and application of equipment, devices, and systems that use electricity, electronics, and electromagnetism. It emerged as an identifiable occupation in the latter half of the 19th century after the commercialization of the electric telegraph, the telephone, and electrical power generation, distribution, and use.
 - C++
 - *Grady Booch* is an American software engineer, best known for developing the Unified Modeling Language with Ivar Jacobson and James Rumbaugh. 
 - *The Standard Template Library* was a software library originally designed by Alexander Stepanov for the C++ programming language that influenced many parts of the C++ Standard Library, though no longer is actively maintained and is now mostly integrated into the C++ standard library itself. It provides four components called algorithms, containers, functors, and iterators .[^6]
