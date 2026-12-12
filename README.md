@@ -89,6 +89,15 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
 - *The Boost C++ Libraries* (also known simply as Boost) are a set of libraries for the C++ programming language that provides support for tasks and structures such as linear algebra, pseudorandom number generation, multithreading, image processing, regular expressions, and unit testing. It currently contains 170 individual libraries. [^5]
 - Qt (/ˈkjuːt/ pronounced "cute"[7][8]) is a cross-platform application development framework for creating graphical user interfaces as well as cross-platform applications that run on various software and hardware platforms such as Linux, Windows, macOS, Android or embedded systems
 
+
+.pflichtenheft, expectations 
+- _“Ingenieure arbeiten im dunklen Kämmerchen“_ 
+- _„Ingenieure bleiben am Wochenende zuhause und erarbeiten neue Ideen“_
+- _„Ingenieure heiraten Ingenieure um Probleme zuhause zu besprechen“_
+- _„Schwaben können nicht Ingenieur“_
+
+
+
 .jobdescription
 ### - Director Consulting: Business Strategy, Innovation & New Technologies (f/m/div.)
 * Ready to architect and build the business around tomorrow's technology for a global leader?
