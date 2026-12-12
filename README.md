@@ -95,6 +95,7 @@ TIS/+ Thales Nokia-Lucent-AlcatelSEL Uni Stuttgart
 - _„Ingenieure bleiben am Wochenende zuhause und erarbeiten neue Ideen“_
 - _„Ingenieure heiraten Ingenieure um Probleme zuhause zu besprechen“_
 - _„Schwaben können nicht Ingenieur“_
+- _“es kommt nichts Gutes nach“_
 
 
 
